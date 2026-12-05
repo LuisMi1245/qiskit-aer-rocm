@@ -1,0 +1,1463 @@
+
+[1/7] Dependencias de Fedora
+Actualizando y cargando repositorios:
+ Fedora 45 openh264 (From Cisco) - x86_ 100% |   1.9 KiB/s |   5.3 KiB |  00m03s
+ Fedora 45 - x86_64 - Updates           100% |   2.2 MiB/s |   6.7 MiB |  00m03s
+ Fedora 45 - x86_64                     100% |   7.5 MiB/s |  36.7 MiB |  00m05s
+Repositorios cargados.
+El paquete "git-2.56.1-1.fc45.x86_64" ya está instalado.
+El paquete "python3-3.15.2-1.fc45.x86_64" ya está instalado.
+El paquete "python-pip-wheel-26.1.2-5.fc45.noarch" ya está instalado.
+
+Paquete                   Arq.   Versión                Repositorio    Tamaño
+Instalando:
+ binutils                 x86_64 0:2.47-1.fc45          fedora       28.4 MiB
+ cmake                    x86_64 0:4.3.0-7.fc45         updates      40.4 MiB
+ gcc-c++                  x86_64 0:16.2.1-3.fc45        updates      46.8 MiB
+ gcc-gfortran             x86_64 0:16.2.1-3.fc45        updates      45.2 MiB
+ hipblas-devel            x86_64 0:7.2.0-8.fc45         fedora        2.4 MiB
+ hipcc                    x86_64 0:22-15.rocm7.2.1.fc45 updates     632.8 KiB
+ hipcub-devel             x86_64 0:7.2.0-5.fc45         fedora        1.3 MiB
+ hiprand-devel            x86_64 0:7.2.0-5.fc45         fedora      184.0 KiB
+ json-devel               x86_64 0:3.12.0-3.fc45        fedora        1.0 MiB
+ lapack-devel             x86_64 0:3.12.0-12.fc45       fedora        1.6 MiB
+ ninja-build              x86_64 0:1.13.2-6.fc45        fedora      497.5 KiB
+ openblas-devel           x86_64 0:0.3.34-1.fc45        fedora        1.7 MiB
+ python3-devel            x86_64 0:3.15.2-1.fc45        updates       2.5 MiB
+ rocm-hip-devel           x86_64 0:7.2.2-4.fc45         fedora        2.4 MiB
+ rocm-omp-devel           x86_64 0:7.2.0-4.fc45         fedora        1.4 MiB
+ rocminfo                 x86_64 0:7.2.0-5.fc45         fedora       81.8 KiB
+ rocprim-devel            noarch 0:7.2.0-6.fc45         fedora        6.3 MiB
+ rocthrust-devel          x86_64 0:7.2.0-6.fc45         fedora        5.0 MiB
+ spdlog-devel             x86_64 0:1.17.0-3.fc45        fedora      376.0 KiB
+Instalando dependencias:
+ blas                     x86_64 0:3.12.0-12.fc45       fedora        1.4 MiB
+ blas-devel               x86_64 0:3.12.0-12.fc45       fedora      131.9 KiB
+ blas64                   x86_64 0:3.12.0-12.fc45       fedora        1.0 MiB
+ blas64_                  x86_64 0:3.12.0-12.fc45       fedora        1.0 MiB
+ cmake-data               noarch 0:4.3.0-7.fc45         updates       9.4 MiB
+ cmake-filesystem         x86_64 0:4.3.0-7.fc45         updates       0.0   B
+ cpp                      x86_64 0:16.2.1-3.fc45        updates      42.6 MiB
+ emacs-filesystem         x86_64 1:30.2-3.fc45          fedora        0.0   B
+ fmt-devel                x86_64 0:12.1.0-3.fc45        fedora      575.5 KiB
+ gcc                      x86_64 0:16.2.1-3.fc45        updates     121.8 MiB
+ glibc-devel              x86_64 0:2.44-2.fc45          updates       2.3 MiB
+ hipblas                  x86_64 0:7.2.0-8.fc45         fedora      803.0 KiB
+ hipblas-common-devel     noarch 0:7.2.0-4.fc45         fedora       16.8 KiB
+ hiprand                  x86_64 0:7.2.0-5.fc45         fedora       21.6 KiB
+ jsoncpp                  x86_64 0:1.9.6-3.fc44         fedora      285.6 KiB
+ kernel-headers           x86_64 0:7.3.3-300.fc45       updates       7.1 MiB
+ kmod                     x86_64 0:34.2-6.fc45          fedora      255.1 KiB
+ lapack                   x86_64 0:3.12.0-12.fc45       fedora       16.4 MiB
+ lapack64                 x86_64 0:3.12.0-12.fc45       fedora        9.8 MiB
+ lapack64_                x86_64 0:3.12.0-12.fc45       fedora        9.8 MiB
+ libatomic                x86_64 0:16.2.1-3.fc45        updates      45.6 KiB
+ libgfortran              x86_64 0:16.2.1-3.fc45        updates       3.4 MiB
+ libmpc                   x86_64 0:1.4.1-2.fc45         fedora      168.8 KiB
+ libpkgconf               x86_64 0:2.5.1-2.fc45         fedora       90.1 KiB
+ libquadmath              x86_64 0:16.2.1-3.fc45        updates     321.9 KiB
+ libquadmath-devel        x86_64 0:16.2.1-3.fc45        updates      22.2 KiB
+ libstdc++-devel          x86_64 0:16.2.1-3.fc45        updates      41.3 MiB
+ libuv                    x86_64 1:1.52.1-2.fc45        fedora      593.2 KiB
+ libxcrypt-devel          x86_64 0:4.5.2-4.fc45         fedora       31.0 KiB
+ make                     x86_64 1:4.4.1-13.fc45        fedora        1.8 MiB
+ numactl-libs             x86_64 0:2.0.19-5.fc45        fedora       56.8 KiB
+ openblas                 x86_64 0:0.3.34-1.fc45        fedora      138.1 KiB
+ openblas-openmp          x86_64 0:0.3.34-1.fc45        fedora       44.8 MiB
+ openblas-openmp64        x86_64 0:0.3.34-1.fc45        fedora       44.9 MiB
+ openblas-openmp64_       x86_64 0:0.3.34-1.fc45        fedora       44.9 MiB
+ openblas-serial          x86_64 0:0.3.34-1.fc45        fedora       42.5 MiB
+ openblas-serial64        x86_64 0:0.3.34-1.fc45        fedora       42.7 MiB
+ openblas-serial64_       x86_64 0:0.3.34-1.fc45        fedora       42.7 MiB
+ openblas-srpm-macros     noarch 0:2-22.fc45            fedora      112.0   B
+ openblas-threads         x86_64 0:0.3.34-1.fc45        fedora       44.7 MiB
+ openblas-threads64       x86_64 0:0.3.34-1.fc45        fedora       44.8 MiB
+ openblas-threads64_      x86_64 0:0.3.34-1.fc45        fedora       44.8 MiB
+ perl-File-Copy           noarch 0:2.43-527.fc45        fedora       19.6 KiB
+ perl-File-Which          noarch 0:1.27-16.fc45         fedora       30.4 KiB
+ pkgconf                  x86_64 0:2.5.1-2.fc45         fedora       92.7 KiB
+ pkgconf-m4               noarch 0:2.5.1-2.fc45         fedora       14.3 KiB
+ pkgconf-pkg-config       x86_64 0:2.5.1-2.fc45         fedora      989.0   B
+ rhash                    x86_64 0:1.4.5-5.fc45         fedora      354.8 KiB
+ rocblas                  x86_64 0:7.2.0-9.fc45         fedora      974.2 MiB
+ rocm-clang               x86_64 0:22-15.rocm7.2.1.fc45 updates      58.9 MiB
+ rocm-clang-devel         x86_64 0:22-15.rocm7.2.1.fc45 updates      29.4 MiB
+ rocm-clang-libs          x86_64 0:22-15.rocm7.2.1.fc45 updates      95.8 MiB
+ rocm-clang-runtime-devel x86_64 0:22-15.rocm7.2.1.fc45 updates       8.5 MiB
+ rocm-comgr               x86_64 0:22-15.rocm7.2.1.fc45 updates     133.9 MiB
+ rocm-comgr-devel         x86_64 0:22-15.rocm7.2.1.fc45 updates      99.2 KiB
+ rocm-device-libs         x86_64 0:22-15.rocm7.2.1.fc45 updates       3.3 MiB
+ rocm-filesystem          noarch 0:7.2.0-8.fc45         fedora        0.0   B
+ rocm-hip                 x86_64 0:7.2.2-4.fc45         fedora       27.3 MiB
+ rocm-lld                 x86_64 0:22-15.rocm7.2.1.fc45 updates       6.2 MiB
+ rocm-llvm                x86_64 0:22-15.rocm7.2.1.fc45 updates      17.9 MiB
+ rocm-llvm-devel          x86_64 0:22-15.rocm7.2.1.fc45 updates      34.0 MiB
+ rocm-llvm-filesystem     x86_64 0:22-15.rocm7.2.1.fc45 updates       0.0   B
+ rocm-llvm-libs           x86_64 0:22-15.rocm7.2.1.fc45 updates      96.6 MiB
+ rocm-llvm-static         x86_64 0:22-15.rocm7.2.1.fc45 updates       2.2 GiB
+ rocm-runtime             x86_64 0:7.2.1-4.fc45         fedora        3.9 MiB
+ rocm-runtime-devel       x86_64 0:7.2.1-4.fc45         fedora      684.1 KiB
+ rocrand                  x86_64 0:7.2.0-7.fc45         fedora        1.1 GiB
+ rocrand-devel            x86_64 0:7.2.0-7.fc45         fedora        3.7 MiB
+ rocsolver                x86_64 0:7.2.0-7.fc45         fedora        1.0 GiB
+ spdlog                   x86_64 0:1.17.0-3.fc45        fedora      381.2 KiB
+ vim-filesystem           noarch 2:9.2.1302-3.fc45      updates      40.0   B
+ zlib-ng-compat-devel     x86_64 0:2.3.3-6.fc45         fedora      107.0 KiB
+Instalando dependencias débiles:
+ python3-pip              noarch 0:26.1.2-5.fc45        fedora       12.1 MiB
+
+Resumen de la transacción:
+ Instalando:         92 paquetes
+
+El tamaño total de paquetes entrantes es 2 GiB. Se necesita descargar 2 GiB.
+Después de esta operación, 7 GiB extra serán utilizados (instalar 7 GiB, eliminar 0 B).
+[ 1/92] rocminfo-0:7.2.0-5.fc45.x86_64  100% |  92.6 KiB/s |  40.4 KiB |  00m00s
+[ 2/92] rocm-hip-devel-0:7.2.2-4.fc45.x 100% | 458.8 KiB/s | 281.7 KiB |  00m01s
+[ 3/92] ninja-build-0:1.13.2-6.fc45.x86 100% | 245.6 KiB/s | 203.1 KiB |  00m01s
+[ 4/92] rocthrust-devel-0:7.2.0-6.fc45. 100% |   1.1 MiB/s | 662.7 KiB |  00m01s
+[ 5/92] rocprim-devel-0:7.2.0-6.fc45.no 100% | 937.7 KiB/s | 373.2 KiB |  00m00s
+[ 6/92] hipcub-devel-0:7.2.0-5.fc45.x86 100% | 714.1 KiB/s | 151.4 KiB |  00m00s
+[ 7/92] rocm-omp-devel-0:7.2.0-4.fc45.x 100% |   2.2 MiB/s | 472.6 KiB |  00m00s
+[ 8/92] hipblas-devel-0:7.2.0-8.fc45.x8 100% | 392.5 KiB/s |  83.2 KiB |  00m00s
+[ 9/92] hiprand-devel-0:7.2.0-5.fc45.x8 100% | 167.0 KiB/s |  31.2 KiB |  00m00s
+[10/92] kmod-0:34.2-6.fc45.x86_64       100% | 656.5 KiB/s | 137.2 KiB |  00m00s
+[11/92] rocm-filesystem-0:7.2.0-8.fc45. 100% |  73.9 KiB/s |  15.4 KiB |  00m00s
+[12/92] rocm-runtime-0:7.2.1-4.fc45.x86 100% |   2.6 MiB/s | 701.3 KiB |  00m00s
+[13/92] perl-File-Copy-0:2.43-527.fc45. 100% |  82.6 KiB/s |  19.7 KiB |  00m00s
+[14/92] perl-File-Which-0:1.27-16.fc45. 100% |  80.9 KiB/s |  21.4 KiB |  00m00s
+[15/92] rocm-hip-0:7.2.2-4.fc45.x86_64  100% |  19.1 MiB/s |  10.5 MiB |  00m01s
+[16/92] rocm-runtime-devel-0:7.2.1-4.fc 100% | 336.8 KiB/s | 122.2 KiB |  00m00s
+[17/92] hipblas-0:7.2.0-8.fc45.x86_64   100% | 351.2 KiB/s | 118.3 KiB |  00m00s
+[18/92] hipblas-common-devel-0:7.2.0-4. 100% | 149.9 KiB/s |  13.9 KiB |  00m00s
+[19/92] hiprand-0:7.2.0-5.fc45.x86_64   100% | 166.9 KiB/s |  17.4 KiB |  00m00s
+[20/92] rocrand-devel-0:7.2.0-7.fc45.x8 100% |   3.0 MiB/s | 553.9 KiB |  00m00s
+[21/92] numactl-libs-0:2.0.19-5.fc45.x8 100% | 168.6 KiB/s |  31.9 KiB |  00m00s
+[22/92] rocrand-0:7.2.0-7.fc45.x86_64   100% |  11.7 MiB/s |  34.7 MiB |  00m03s
+[23/92] gcc-c++-0:16.2.1-3.fc45.x86_64  100% |   7.8 MiB/s |  17.3 MiB |  00m02s
+[24/92] gcc-0:16.2.1-3.fc45.x86_64      100% |  18.5 MiB/s |  43.2 MiB |  00m02s
+[25/92] libmpc-0:1.4.1-2.fc45.x86_64    100% |  84.5 KiB/s |  75.7 KiB |  00m01s
+[26/92] cpp-0:16.2.1-3.fc45.x86_64      100% |  13.6 MiB/s |  14.6 MiB |  00m01s
+[27/92] make-1:4.4.1-13.fc45.x86_64     100% | 508.0 KiB/s | 588.3 KiB |  00m01s
+[28/92] gcc-gfortran-0:16.2.1-3.fc45.x8 100% |  11.4 MiB/s |  16.3 MiB |  00m01s
+[29/92] cmake-0:4.3.0-7.fc45.x86_64     100% |  16.5 MiB/s |  14.4 MiB |  00m01s
+[30/92] cmake-data-0:4.3.0-7.fc45.noarc 100% |  14.0 MiB/s |   2.7 MiB |  00m00s
+[31/92] cmake-filesystem-0:4.3.0-7.fc45 100% |  91.2 KiB/s |  14.9 KiB |  00m00s
+[32/92] jsoncpp-0:1.9.6-3.fc44.x86_64   100% | 120.4 KiB/s | 110.0 KiB |  00m01s
+[33/92] libuv-1:1.52.1-2.fc45.x86_64    100% | 407.9 KiB/s | 274.1 KiB |  00m01s
+[34/92] rhash-0:1.4.5-5.fc45.x86_64     100% | 187.8 KiB/s | 201.7 KiB |  00m01s
+[35/92] emacs-filesystem-1:30.2-3.fc45. 100% |  10.4 KiB/s |   8.1 KiB |  00m01s
+[36/92] binutils-0:2.47-1.fc45.x86_64   100% |   3.8 MiB/s |   6.2 MiB |  00m02s
+[37/92] python3-devel-0:3.15.2-1.fc45.x 100% | 513.3 KiB/s | 492.2 KiB |  00m01s
+[38/92] openblas-devel-0:0.3.34-1.fc45. 100% |  98.1 KiB/s |  83.1 KiB |  00m01s
+[39/92] openblas-0:0.3.34-1.fc45.x86_64 100% |  73.5 KiB/s |  48.2 KiB |  00m01s
+[40/92] openblas-openmp-0:0.3.34-1.fc45 100% |   3.8 MiB/s |   5.5 MiB |  00m01s
+[41/92] openblas-openmp64-0:0.3.34-1.fc 100% |   4.9 MiB/s |   5.3 MiB |  00m01s
+[42/92] openblas-openmp64_-0:0.3.34-1.f 100% |   3.9 MiB/s |   5.3 MiB |  00m01s
+[43/92] openblas-serial-0:0.3.34-1.fc45 100% |   6.0 MiB/s |   5.2 MiB |  00m01s
+[44/92] openblas-serial64-0:0.3.34-1.fc 100% |   6.1 MiB/s |   5.1 MiB |  00m01s
+[45/92] openblas-serial64_-0:0.3.34-1.f 100% |   6.8 MiB/s |   5.1 MiB |  00m01s
+[46/92] openblas-srpm-macros-0:2-22.fc4 100% |  17.3 KiB/s |   7.5 KiB |  00m00s
+[47/92] openblas-threads-0:0.3.34-1.fc4 100% |   6.6 MiB/s |   5.5 MiB |  00m01s
+[48/92] rocblas-0:7.2.0-9.fc45.x86_64   100% |   9.9 MiB/s | 290.1 MiB |  00m29s
+[49/92] openblas-threads64-0:0.3.34-1.f 100% |   7.1 MiB/s |   5.3 MiB |  00m01s
+[50/92] openblas-threads64_-0:0.3.34-1. 100% |  12.0 MiB/s |   5.3 MiB |  00m00s
+[51/92] lapack-devel-0:3.12.0-12.fc45.x 100% | 178.9 KiB/s |  89.8 KiB |  00m01s
+[52/92] blas-devel-0:3.12.0-12.fc45.x86 100% |  68.5 KiB/s |  26.4 KiB |  00m00s
+[53/92] lapack-0:3.12.0-12.fc45.x86_64  100% |  18.1 MiB/s |  12.5 MiB |  00m01s
+[54/92] lapack64-0:3.12.0-12.fc45.x86_6 100% |   3.8 MiB/s |   3.0 MiB |  00m01s
+[55/92] lapack64_-0:3.12.0-12.fc45.x86_ 100% |   4.1 MiB/s |   3.0 MiB |  00m01s
+[56/92] blas-0:3.12.0-12.fc45.x86_64    100% |   1.0 MiB/s | 689.7 KiB |  00m01s
+[57/92] blas64-0:3.12.0-12.fc45.x86_64  100% | 431.6 KiB/s | 262.0 KiB |  00m01s
+[58/92] blas64_-0:3.12.0-12.fc45.x86_64 100% | 423.5 KiB/s | 262.1 KiB |  00m01s
+[59/92] json-devel-0:3.12.0-3.fc45.x86_ 100% | 319.9 KiB/s | 168.9 KiB |  00m01s
+[60/92] spdlog-devel-0:1.17.0-3.fc45.x8 100% | 194.5 KiB/s | 100.4 KiB |  00m01s
+[61/92] fmt-devel-0:12.1.0-3.fc45.x86_6 100% | 179.7 KiB/s | 130.5 KiB |  00m01s
+[62/92] spdlog-0:1.17.0-3.fc45.x86_64   100% | 177.0 KiB/s | 128.5 KiB |  00m01s
+[63/92] hipcc-0:22-15.rocm7.2.1.fc45.x8 100% | 229.7 KiB/s | 149.5 KiB |  00m01s
+[64/92] rocm-device-libs-0:22-15.rocm7. 100% | 506.2 KiB/s | 509.3 KiB |  00m01s
+[65/92] rocm-clang-devel-0:22-15.rocm7. 100% |   3.5 MiB/s |   3.0 MiB |  00m01s
+[66/92] rocm-lld-0:22-15.rocm7.2.1.fc45 100% |   3.3 MiB/s |   1.6 MiB |  00m00s
+[67/92] rocm-llvm-filesystem-0:22-15.ro 100% | 101.6 KiB/s |  16.1 KiB |  00m00s
+[68/92] rocm-clang-0:22-15.rocm7.2.1.fc 100% |  15.7 MiB/s |  13.8 MiB |  00m01s
+[69/92] rocm-llvm-libs-0:22-15.rocm7.2. 100% |  18.3 MiB/s |  22.2 MiB |  00m01s
+[70/92] rocm-llvm-devel-0:22-15.rocm7.2 100% |  11.0 MiB/s |   5.0 MiB |  00m00s
+[71/92] rocm-comgr-devel-0:22-15.rocm7. 100% | 166.9 KiB/s |  31.2 KiB |  00m00s
+[72/92] rocm-clang-libs-0:22-15.rocm7.2 100% |  15.0 MiB/s |  23.8 MiB |  00m02s
+[73/92] rocm-clang-runtime-devel-0:22-1 100% |   1.9 MiB/s | 693.7 KiB |  00m00s
+[74/92] rocm-llvm-0:22-15.rocm7.2.1.fc4 100% |  11.8 MiB/s |   4.7 MiB |  00m00s
+[75/92] rocm-comgr-0:22-15.rocm7.2.1.fc 100% |  17.3 MiB/s |  32.2 MiB |  00m02s
+[76/92] libstdc++-devel-0:16.2.1-3.fc45 100% |  12.0 MiB/s |   6.0 MiB |  00m00s
+[77/92] pkgconf-pkg-config-0:2.5.1-2.fc 100% |   6.7 KiB/s |   9.5 KiB |  00m01s
+[78/92] pkgconf-0:2.5.1-2.fc45.x86_64   100% |  26.6 KiB/s |  49.0 KiB |  00m02s
+[79/92] pkgconf-m4-0:2.5.1-2.fc45.noarc 100% |   8.8 KiB/s |  13.8 KiB |  00m02s
+[80/92] libpkgconf-0:2.5.1-2.fc45.x86_6 100% |  23.6 KiB/s |  42.6 KiB |  00m02s
+[81/92] libgfortran-0:16.2.1-3.fc45.x86 100% | 870.1 KiB/s | 989.3 KiB |  00m01s
+[82/92] vim-filesystem-2:9.2.1302-3.fc4 100% |  93.3 KiB/s |  15.7 KiB |  00m00s
+[83/92] zlib-ng-compat-devel-0:2.3.3-6. 100% |  30.6 KiB/s |  37.8 KiB |  00m01s
+[84/92] libquadmath-0:16.2.1-3.fc45.x86 100% | 577.8 KiB/s | 210.9 KiB |  00m00s
+[85/92] libquadmath-devel-0:16.2.1-3.fc 100% | 253.3 KiB/s |  50.7 KiB |  00m00s
+[86/92] glibc-devel-0:2.44-2.fc45.x86_6 100% |   1.7 MiB/s | 658.8 KiB |  00m00s
+[87/92] libxcrypt-devel-0:4.5.2-4.fc45. 100% |  25.5 KiB/s |  30.4 KiB |  00m01s
+[88/92] libatomic-0:16.2.1-3.fc45.x86_6 100% | 294.6 KiB/s |  58.9 KiB |  00m00s
+[89/92] kernel-headers-0:7.3.3-300.fc45 100% |   2.5 MiB/s |   1.8 MiB |  00m01s
+[90/92] python3-pip-0:26.1.2-5.fc45.noa 100% |   2.3 MiB/s |   2.7 MiB |  00m01s
+[91/92] rocm-llvm-static-0:22-15.rocm7. 100% |   9.8 MiB/s | 301.4 MiB |  00m31s
+[92/92] rocsolver-0:7.2.0-7.fc45.x86_64 100% |  13.5 MiB/s | 943.6 MiB |  01m10s
+--------------------------------------------------------------------------------
+[92/92] Total                           100% |  26.1 MiB/s |   1.8 GiB |  01m12s
+Ejecutando transacción
+[ 1/94] Verificar archivos de paquete   100% |  25.0   B/s |  92.0   B |  00m04s
+[ 2/94] Preparar transacción            100% | 516.0   B/s |  92.0   B |  00m00s
+[ 3/94] Instalando rocm-filesystem-0:7. 100% |   1.2 MiB/s |  15.8 KiB |  00m00s
+[ 4/94] Instalando cmake-filesystem-0:4 100% |   3.0 MiB/s |   9.4 KiB |  00m00s
+[ 5/94] Instalando libgfortran-0:16.2.1 100% | 566.4 MiB/s |   3.4 MiB |  00m00s
+[ 6/94] Instalando rocm-llvm-filesystem 100% |   1.8 MiB/s |   3.8 KiB |  00m00s
+[ 7/94] Instalando openblas-0:0.3.34-1. 100% | 136.6 MiB/s | 139.9 KiB |  00m00s
+[ 8/94] Instalando rocm-llvm-libs-0:22- 100% | 134.3 MiB/s |  96.6 MiB |  00m01s
+[ 9/94] Instalando libmpc-0:1.4.1-2.fc4 100% |  55.5 MiB/s | 170.4 KiB |  00m00s
+[10/94] Instalando libstdc++-devel-0:16 100% | 658.5 MiB/s |  41.5 MiB |  00m00s
+[11/94] Instalando rocm-clang-libs-0:22 100% | 129.6 MiB/s |  95.8 MiB |  00m01s
+[12/94] Instalando blas-0:3.12.0-12.fc4 100% |  87.1 MiB/s |   1.5 MiB |  00m00s
+[13/94] Instalando blas64-0:3.12.0-12.f 100% | 515.6 MiB/s |   1.0 MiB |  00m00s
+[14/94] Instalando blas64_-0:3.12.0-12. 100% | 344.7 MiB/s |   1.0 MiB |  00m00s
+[15/94] Instalando rocm-comgr-0:22-15.r 100% | 137.7 MiB/s | 133.9 MiB |  00m01s
+[16/94] Instalando libquadmath-0:16.2.1 100% | 157.7 MiB/s | 323.1 KiB |  00m00s
+[17/94] Instalando vim-filesystem-2:9.2 100% |   2.3 MiB/s |   4.7 KiB |  00m00s
+[18/94] Instalando binutils-0:2.47-1.fc 100% | 498.2 MiB/s |  28.4 MiB |  00m00s
+[19/94] Instalando make-1:4.4.1-13.fc45 100% | 106.1 MiB/s |   1.8 MiB |  00m00s
+[20/94] Instalando lapack64_-0:3.12.0-1 100% | 699.1 MiB/s |   9.8 MiB |  00m00s
+[21/94] Instalando lapack64-0:3.12.0-12 100% | 375.8 MiB/s |   9.8 MiB |  00m00s
+[22/94] Instalando lapack-0:3.12.0-12.f 100% |  49.5 MiB/s |  17.6 MiB |  00m00s
+[23/94] Instalando cpp-0:16.2.1-3.fc45. 100% | 608.2 MiB/s |  42.6 MiB |  00m00s
+[24/94] Instalando rocm-lld-0:22-15.roc 100% | 119.9 MiB/s |   6.2 MiB |  00m00s
+[25/94] Instalando rocm-llvm-0:22-15.ro 100% | 119.4 MiB/s |  17.9 MiB |  00m00s
+[26/94] Instalando openblas-openmp-0:0. 100% |   1.1 GiB/s |  44.8 MiB |  00m00s
+[27/94] Instalando openblas-openmp64-0: 100% |   1.2 GiB/s |  44.9 MiB |  00m00s
+[28/94] Instalando openblas-openmp64_-0 100% |   1.2 GiB/s |  44.9 MiB |  00m00s
+[29/94] Instalando openblas-serial-0:0. 100% |   1.2 GiB/s |  42.5 MiB |  00m00s
+[30/94] Instalando openblas-serial64-0: 100% |   1.2 GiB/s |  42.7 MiB |  00m00s
+[31/94] Instalando openblas-serial64_-0 100% |   1.2 GiB/s |  42.7 MiB |  00m00s
+[32/94] Instalando openblas-threads-0:0 100% |   1.1 GiB/s |  44.7 MiB |  00m00s
+[33/94] Instalando openblas-threads64-0 100% |   1.2 GiB/s |  44.8 MiB |  00m00s
+[34/94] Instalando openblas-threads64_- 100% |   1.2 GiB/s |  44.8 MiB |  00m00s
+[35/94] Instalando rocm-clang-runtime-d 100% | 190.8 MiB/s |   8.6 MiB |  00m00s
+[36/94] Instalando rocm-clang-0:22-15.r 100% | 136.3 MiB/s |  58.9 MiB |  00m00s
+[37/94] Instalando rocm-clang-devel-0:2 100% | 138.9 MiB/s |  29.6 MiB |  00m00s
+[38/94] Instalando rocprim-devel-0:7.2. 100% | 531.4 MiB/s |   6.4 MiB |  00m00s
+[39/94] Instalando hipblas-common-devel 100% |   8.9 MiB/s |  18.2 KiB |  00m00s
+[40/94] Instalando kernel-headers-0:7.3 100% | 206.2 MiB/s |   7.2 MiB |  00m00s
+[41/94] Instalando libatomic-0:16.2.1-3 100% |  45.6 MiB/s |  46.7 KiB |  00m00s
+[42/94] Instalando libpkgconf-0:2.5.1-2 100% |  89.1 MiB/s |  91.3 KiB |  00m00s
+[43/94] Instalando pkgconf-0:2.5.1-2.fc 100% |   7.2 MiB/s |  95.2 KiB |  00m00s
+[44/94] Instalando pkgconf-m4-0:2.5.1-2 100% |  14.4 MiB/s |  14.7 KiB |  00m00s
+[45/94] Instalando pkgconf-pkg-config-0 100% | 147.8 KiB/s |   1.8 KiB |  00m00s
+[46/94] Instalando kmod-0:34.2-6.fc45.x 100% |  19.6 MiB/s | 261.0 KiB |  00m00s
+[47/94] Instalando fmt-devel-0:12.1.0-3 100% | 282.5 MiB/s | 578.6 KiB |  00m00s
+[48/94] Instalando zlib-ng-compat-devel 100% |  26.5 MiB/s | 108.6 KiB |  00m00s
+[49/94] Instalando rocm-llvm-devel-0:22 100% | 148.3 MiB/s |  34.4 MiB |  00m00s
+[50/94] Instalando rocm-llvm-static-0:2 100% | 178.8 MiB/s |   2.2 GiB |  00m13s
+[51/94] Instalando rocm-device-libs-0:2 100% | 126.3 MiB/s |   3.3 MiB |  00m00s
+[52/94] Instalando rocm-comgr-devel-0:2 100% |  49.1 MiB/s | 100.6 KiB |  00m00s
+[53/94] Instalando libxcrypt-devel-0:4. 100% |  16.3 MiB/s |  33.3 KiB |  00m00s
+[54/94] Instalando glibc-devel-0:2.44-2 100% | 140.4 MiB/s |   2.4 MiB |  00m00s
+[55/94] Instalando gcc-0:16.2.1-3.fc45. 100% | 543.9 MiB/s | 121.8 MiB |  00m00s
+[56/94] Instalando libquadmath-devel-0: 100% |  11.6 MiB/s |  23.7 KiB |  00m00s
+[57/94] Instalando gcc-gfortran-0:16.2. 100% | 628.2 MiB/s |  45.2 MiB |  00m00s
+[58/94] Instalando blas-devel-0:3.12.0- 100% |  66.7 MiB/s | 136.6 KiB |  00m00s
+[59/94] Instalando spdlog-0:1.17.0-3.fc 100% | 186.8 MiB/s | 382.6 KiB |  00m00s
+[60/94] Instalando openblas-srpm-macros 100% | 382.8 KiB/s | 392.0   B |  00m00s
+[61/94] Instalando emacs-filesystem-1:3 100% | 793.0 KiB/s | 812.0   B |  00m00s
+[62/94] Instalando rhash-0:1.4.5-5.fc45 100% |  29.3 MiB/s | 360.1 KiB |  00m00s
+[63/94] Instalando libuv-1:1.52.1-2.fc4 100% | 291.0 MiB/s | 596.0 KiB |  00m00s
+[64/94] Instalando jsoncpp-0:1.9.6-3.fc 100% | 140.2 MiB/s | 287.1 KiB |  00m00s
+[65/94] Instalando cmake-0:4.3.0-7.fc45 100% | 594.2 MiB/s |  40.4 MiB |  00m00s
+[66/94] Instalando cmake-data-0:4.3.0-7 100% |  76.3 MiB/s |  10.1 MiB |  00m00s
+[67/94] Instalando numactl-libs-0:2.0.1 100% | 887.3 KiB/s |  57.7 KiB |  00m00s
+[68/94] Instalando rocm-runtime-0:7.2.1 100% |  84.1 MiB/s |   3.9 MiB |  00m00s
+[69/94] Instalando rocminfo-0:7.2.0-5.f 100% |   2.9 MiB/s |  83.2 KiB |  00m00s
+[70/94] Instalando hipcc-0:22-15.rocm7. 100% |  36.4 MiB/s | 634.5 KiB |  00m00s
+[71/94] Instalando rocm-hip-0:7.2.2-4.f 100% | 504.8 MiB/s |  27.3 MiB |  00m00s
+[72/94] Instalando rocblas-0:7.2.0-9.fc 100% | 156.6 MiB/s | 974.7 MiB |  00m06s
+[73/94] Instalando rocrand-0:7.2.0-7.fc 100% | 343.8 MiB/s |   1.1 GiB |  00m03s
+[74/94] Instalando hiprand-0:7.2.0-5.fc 100% |   7.5 MiB/s |  23.0 KiB |  00m00s
+[75/94] Instalando rocrand-devel-0:7.2. 100% | 147.2 MiB/s |   3.7 MiB |  00m00s
+[76/94] Instalando rocsolver-0:7.2.0-7. 100% |  64.1 MiB/s |   1.0 GiB |  00m17s
+[77/94] Instalando hipblas-0:7.2.0-8.fc 100% | 130.9 MiB/s | 804.4 KiB |  00m00s
+[78/94] Instalando rocm-runtime-devel-0 100% | 336.1 MiB/s | 688.3 KiB |  00m00s
+[79/94] Instalando perl-File-Which-0:1. 100% |  30.7 MiB/s |  31.4 KiB |  00m00s
+[80/94] Instalando perl-File-Copy-0:2.4 100% |  19.7 MiB/s |  20.2 KiB |  00m00s
+[81/94] Instalando rocm-hip-devel-0:7.2 100% | 153.6 MiB/s |   2.5 MiB |  00m00s
+[82/94] Instalando hipblas-devel-0:7.2. 100% | 300.4 MiB/s |   2.4 MiB |  00m00s
+[83/94] Instalando hiprand-devel-0:7.2. 100% |  91.2 MiB/s | 186.7 KiB |  00m00s
+[84/94] Instalando openblas-devel-0:0.3 100% | 842.1 MiB/s |   1.7 MiB |  00m00s
+[85/94] Instalando spdlog-devel-0:1.17. 100% |  76.5 MiB/s | 391.9 KiB |  00m00s
+[86/94] Instalando lapack-devel-0:3.12. 100% | 534.1 MiB/s |   1.6 MiB |  00m00s
+[87/94] Instalando gcc-c++-0:16.2.1-3.f 100% | 641.3 MiB/s |  46.8 MiB |  00m00s
+[88/94] Instalando python3-devel-0:3.15 100% | 110.8 MiB/s |   2.5 MiB |  00m00s
+[89/94] Instalando json-devel-0:3.12.0- 100% | 258.3 MiB/s |   1.0 MiB |  00m00s
+[90/94] Instalando hipcub-devel-0:7.2.0 100% | 113.9 MiB/s |   1.4 MiB |  00m00s
+[91/94] Instalando ninja-build-0:1.13.2 100% |  37.6 MiB/s | 500.6 KiB |  00m00s
+[92/94] Instalando rocm-omp-devel-0:7.2 100% | 275.4 MiB/s |   1.4 MiB |  00m00s
+[93/94] Instalando rocthrust-devel-0:7. 100% | 112.7 MiB/s |   5.2 MiB |  00m00s
+[94/94] Instalando python3-pip-0:26.1.2 100% |  12.3 MiB/s |  12.3 MiB |  00m01s
+¡Completado!
+
+[2/7] Detección de gfx1201 y ejecución del kernel HIP
+  Name:                    gfx1201                            
+HIP version: 7.2.53211-9999
+clang version 22.0.0.rocm
+Target: x86_64-redhat-linux-gnu
+Thread model: posix
+InstalledDir: /usr/lib64/rocm/llvm/bin
+	libamdhip64.so.7 => /lib64/libamdhip64.so.7 (0x00007f4ce8c7b000)
+HIP 0 | AMD Radeon RX 9070 XT | gfx1201 | PCI 0000:03:00.0
+Kernel HIP correcto en gfx1201 (índice 0).
+0
+
+[3/7] Entornos de CPython 3.15 y dependencias de Qiskit
+Collecting pip==26.3
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting setuptools==84.2.1
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel==0.48.0
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting scikit-build==1.0.0
+  Downloading scikit_build-1.0.0-py3-none-any.whl.metadata (27 kB)
+Collecting scikit-build-core==1.1.2
+  Downloading scikit_build_core-1.1.2-py3-none-any.whl.metadata (19 kB)
+Collecting pybind11==3.1.0
+  Downloading pybind11-3.1.0-py3-none-any.whl.metadata (10 kB)
+Collecting auditwheel==6.8.2
+  Downloading auditwheel-6.8.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting packaging>=24.0 (from wheel==0.48.0)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pathspec>=0.12.0 (from scikit-build-core==1.1.2)
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting pyelftools>=0.24 (from auditwheel==6.8.2)
+  Downloading pyelftools-0.33-py3-none-any.whl.metadata (1.0 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 6.9 MB/s  0:00:00
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 26.7 MB/s  0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Downloading scikit_build-1.0.0-py3-none-any.whl (41 kB)
+Downloading scikit_build_core-1.1.2-py3-none-any.whl (295 kB)
+Downloading pybind11-3.1.0-py3-none-any.whl (319 kB)
+Downloading auditwheel-6.8.2-py3-none-any.whl (65 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading pyelftools-0.33-py3-none-any.whl (201 kB)
+Installing collected packages: setuptools, pyelftools, pybind11, pip, pathspec, packaging, wheel, scikit-build-core, auditwheel, scikit-build
+  Attempting uninstall: pip
+    Found existing installation: pip 26.1.2
+    Uninstalling pip-26.1.2:
+      Successfully uninstalled pip-26.1.2
+
+Successfully installed auditwheel-6.8.2 packaging-26.4 pathspec-1.1.1 pip-26.3 pybind11-3.1.0 pyelftools-0.33 scikit-build-1.0.0 scikit-build-core-1.1.2 setuptools-84.2.1 wheel-0.48.0
+Collecting dill @ git+https://github.com/uqfoundation/dill@e862cad2041c05f812791bb4998aa4ae5ba74fb3
+  Cloning https://github.com/uqfoundation/dill (to revision e862cad2041c05f812791bb4998aa4ae5ba74fb3) to ./.trabajo-LIPOZKPO/tmp/pip-wheel-f50swiup/dill_9793b68524344264a3251f1366aee9ac
+  Running command git clone --filter=blob:none --quiet https://github.com/uqfoundation/dill /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/tmp/pip-wheel-f50swiup/dill_9793b68524344264a3251f1366aee9ac
+  Running command git rev-parse -q --verify 'e862cad2041c05f812791bb4998aa4ae5ba74fb3^{commit}'
+  e862cad2041c05f812791bb4998aa4ae5ba74fb3
+  Running command git checkout -q e862cad2041c05f812791bb4998aa4ae5ba74fb3
+  Resolved https://github.com/uqfoundation/dill to commit e862cad2041c05f812791bb4998aa4ae5ba74fb3
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: dill
+  Building wheel for dill (pyproject.toml): started
+  Building wheel for dill (pyproject.toml): finished with status 'done'
+  Created wheel for dill: filename=dill-0.4.2.dev0-py3-none-any.whl size=122543 sha256=765a2f40ea9e2b15ffa38a40b194e86978c61eac147d804db9d20170e2f0985d
+  Stored in directory: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/pip-cache/wheels/5a/5b/1f/8e71694e812dd686fafc1895d485cc99c0c8e7b0325fe4c141
+Successfully built dill
+Processing ./.trabajo-LIPOZKPO/dill/dill-0.4.2.dev0-py3-none-any.whl
+Collecting qiskit==2.6.2
+  Downloading qiskit-2.6.2-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy==1.18.1
+  Downloading scipy-1.18.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting psutil==7.2.2
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting python-dateutil==4.0.0
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting rustworkx==0.18.1
+  Downloading rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+Collecting stevedore==5.10.0
+  Downloading stevedore-5.10.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions==4.16.0
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting tzdata==2026.6
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading qiskit-2.6.2-cp310-abi3-manylinux_2_28_x86_64.whl (9.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 19.6 MB/s  0:00:00
+Downloading numpy-2.5.5-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 33.7 MB/s  0:00:00
+Downloading scipy-1.18.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 45.9 MB/s  0:00:00
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 40.5 MB/s  0:00:00
+Downloading stevedore-5.10.0-py3-none-any.whl (56 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/dill-0.4.2.dev0-py3-none-any.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/qiskit-2.6.2-cp310-abi3-manylinux_2_28_x86_64.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/numpy-2.5.5-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/scipy-1.18.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/python_dateutil-4.0.0-py3-none-any.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/stevedore-5.10.0-py3-none-any.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/typing_extensions-4.16.0-py3-none-any.whl
+Saved ./.trabajo-LIPOZKPO/producto/wheelhouse/tzdata-2026.6-py2.py3-none-any.whl
+Successfully downloaded dill qiskit numpy scipy psutil python-dateutil rustworkx stevedore typing-extensions tzdata
+Looking in links: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/producto/wheelhouse
+Processing ./.trabajo-LIPOZKPO/dill/dill-0.4.2.dev0-py3-none-any.whl
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/qiskit-2.6.2-cp310-abi3-manylinux_2_28_x86_64.whl
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/numpy-2.5.5-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from qiskit==2.6.2)
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/scipy-1.18.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from qiskit==2.6.2)
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from qiskit==2.6.2)
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/stevedore-5.10.0-py3-none-any.whl (from qiskit==2.6.2)
+Processing ./.trabajo-LIPOZKPO/producto/wheelhouse/typing_extensions-4.16.0-py3-none-any.whl (from qiskit==2.6.2)
+Installing collected packages: typing-extensions, stevedore, numpy, dill, scipy, rustworkx, qiskit
+
+Successfully installed dill-0.4.2.dev0 numpy-2.5.5 qiskit-2.6.2 rustworkx-0.18.1 scipy-1.18.1 stevedore-5.10.0 typing-extensions-4.16.0
+
+[4/7] Fuentes de Aer 0.18.4 y configuración de Fedora
+Clonando en '/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer'...
+advertencia: ¡refs/tags/0.18.4 76388a266facca571238c3e638407c5412b5d5fd no es un commit!
+Nota: cambiando a '75b0d8e308d001700e46617436c60f1d41be8378'.
+
+Te encuentras en estado 'detached HEAD'. Puedes revisar por aquí, hacer
+cambios experimentales y hacer commits, y puedes descartar cualquier
+commit que hayas hecho en este estado sin impactar a tu rama realizando
+otro checkout.
+
+Si quieres crear una nueva rama para mantener los commits que has creado,
+puedes hacerlo (ahora o después) usando -c con el comando checkout. Ejemplo:
+
+  git switch -c <nombre-de-nueva-rama>
+
+O deshacer la operación con:
+
+  git switch -
+
+Desactiva este aviso poniendo la variable de config advice.detachedHead en false
+
+gfx1201: 5 declaraciones de memoria compartida verificadas.
+
+[5/7] Compilación del wheel ROCm
+CMAKE_ARGS=-DAER_THRUST_BACKEND=ROCM -DAER_ROCM_ARCH=gfx1201 -DAER_MPI=OFF -DAER_ENABLE_CUQUANTUM=OFF -DDISABLE_CONAN=ON -DBUILD_TESTS=OFF -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_C_COMPILER=/usr/lib64/rocm/llvm/bin/clang -DCMAKE_CXX_COMPILER=/usr/lib64/rocm/llvm/bin/clang++ -DCMAKE_HIP_COMPILER=/usr/lib64/rocm/llvm/bin/clang++ -DCMAKE_HIP_COMPILER_ROCM_ROOT=/usr -DHIP_DIR=/usr/lib64/cmake/hip -DCMAKE_CXX_STANDARD=17 -DCMAKE_HIP_STANDARD=17 -DPython_EXECUTABLE=/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/bin/python -DPython3_EXECUTABLE=/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/bin/python -DPYTHON_EXECUTABLE=/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/bin/python
+CMAKE_BUILD_PARALLEL_LEVEL=2
+WARNING: Minimum CMake version set as 'CMakeLists.txt' is less than 3.15. This is not supported by scikit-build-core; set manually or increase to avoid this warning.
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: Apache Software License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  self._finalize_license_expression()
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer
+copying qiskit_aer/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer
+copying qiskit_aer/aererror.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer
+copying qiskit_aer/aerprovider.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer
+copying qiskit_aer/version.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/aer_compiler.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/aer_simulator.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/aerbackend.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/backend_utils.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/backendconfiguration.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/backendproperties.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/compatibility.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/name_mapping.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/qasm_simulator.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/statevector_simulator.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+copying qiskit_aer/backends/unitary_simulator.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/backends
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs
+copying qiskit_aer/jobs/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs
+copying qiskit_aer/jobs/aerjob.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs
+copying qiskit_aer/jobs/utils.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/library
+copying qiskit_aer/library/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library
+copying qiskit_aer/library/default_qubits.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/noise
+copying qiskit_aer/noise/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise
+copying qiskit_aer/noise/noise_model.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise
+copying qiskit_aer/noise/noiseerror.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+copying qiskit_aer/primitives/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+copying qiskit_aer/primitives/estimator.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+copying qiskit_aer/primitives/estimator_v2.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+copying qiskit_aer/primitives/sampler.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+copying qiskit_aer/primitives/sampler_v2.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info
+copying qiskit_aer/quantum_info/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/utils
+copying qiskit_aer/utils/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/utils
+copying qiskit_aer/utils/noise_model_inserter.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/utils
+copying qiskit_aer/utils/noise_transformation.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/utils
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions
+copying qiskit_aer/library/control_flow_instructions/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions
+copying qiskit_aer/library/control_flow_instructions/jump.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions
+copying qiskit_aer/library/control_flow_instructions/mark.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions
+copying qiskit_aer/library/control_flow_instructions/store.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_amplitudes.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_clifford.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_data.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_density_matrix.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_expectation_value.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_matrix_product_state.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_probabilities.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_stabilizer.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_state.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_statevector.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_superop.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+copying qiskit_aer/library/save_instructions/save_unitary.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_density_matrix.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_matrix_product_state.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_stabilizer.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_statevector.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_superop.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+copying qiskit_aer/library/set_instructions/set_unitary.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device
+copying qiskit_aer/noise/device/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device
+copying qiskit_aer/noise/device/models.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device
+copying qiskit_aer/noise/device/parameters.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/base_quantum_error.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/pauli_error.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/pauli_lindblad_error.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/quantum_error.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/readout_error.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+copying qiskit_aer/noise/errors/standard_errors.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes
+copying qiskit_aer/noise/passes/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes
+copying qiskit_aer/noise/passes/local_noise_pass.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes
+copying qiskit_aer/noise/passes/relaxation_noise_pass.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes
+creating build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states
+copying qiskit_aer/quantum_info/states/__init__.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states
+copying qiskit_aer/quantum_info/states/aer_densitymatrix.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states
+copying qiskit_aer/quantum_info/states/aer_state.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states
+copying qiskit_aer/quantum_info/states/aer_statevector.py -> build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states
+copying qiskit_aer/VERSION.txt -> build/lib.linux-x86_64-cpython-315/qiskit_aer
+copying qiskit_aer/library/instructions_table.csv -> build/lib.linux-x86_64-cpython-315/qiskit_aer/library
+running build_ext
+running build_cmake
+WARNING: scikit-build-core[setuptools] or scikit-build-core[wheel-free-setuptools] is not in build-system.requires. Add it to keep working if the plugin moves to a separate package in the future.
+loading initial cache file build/temp.linux-x86_64-cpython-315/_skbuild/CMakeInit.txt
+CMake Deprecation Warning at CMakeLists.txt:11 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The CXX compiler identification is Clang 22.0.0
+-- The C compiler identification is Clang 22.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/lib64/rocm/llvm/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/lib64/rocm/llvm/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- nlohmann_json 3.11.3 NOT found! Looking for any other version available.
+-- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.12.0")
+-- nlohmann_json version found: 3.12.0. WARNING: This version may not work!!!
+-- Using system-provided nlohmann_json library
+-- spdlog 1.14.1 NOT found! Looking for any other version available.
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- spdlog version found: 1.17.0. WARNING: This version may not work!!!
+-- Using system-provided spdlog library
+-- rocThrust headers: /usr/include
+-- Looking for OpenMP support...
+-- OpenMP found!
+-- OpenMP_CXX_FLAGS = -fopenmp=libomp
+-- OpenMP_EXE_LINKER_FLAGS = 
+-- Looking for OpenBLAS library...
+-- BLAS library found: /usr/lib64/libopenblas.so
+-- Performing Test flag_supported
+-- Performing Test flag_supported - Success
+-- ROCm build targeting GPU Architectures: gfx1201
+-- ROCm assumed path: /usr
+-- Performing Test HIP_CLANG_SUPPORTS_PARALLEL_JOBS
+-- Performing Test HIP_CLANG_SUPPORTS_PARALLEL_JOBS - Success
+-- Found HIP: 7.2.53211
+CMake Warning (dev) at cmake/FindPybind11.cmake:1 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  qiskit_aer/backends/wrappers/CMakeLists.txt:2 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonLibs: /usr/lib64/libpython3.15.so (found version "3.15.2")
+-- /usr/include/python3.15
+-- PYTHON EXECUTABLE: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/bin/python
+-- PYCOMM RAW: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include
+-- PYBIND INCLUDES: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_HIP_COMPILER
+    CMAKE_HIP_COMPILER_ROCM_ROOT
+
+
+-- Build files have been written to: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/build/temp.linux-x86_64-cpython-315/_skbuild
+Change Dir: '/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/build/temp.linux-x86_64-cpython-315/_skbuild'
+
+Run Build Command(s): /usr/bin/ninja-build -v -j 2
+[1/3] /usr/lib64/rocm/llvm/bin/clang++ -DAER_THRUST_GPU -DAER_THRUST_ROCM -DAER_THRUST_SUPPORTED=TRUE -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -DUSE_PROF_API=1 -D__HIP_PLATFORM_AMD__=1 -Dcontroller_wrappers_EXPORTS -I/usr/include/python3.15 -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src -pedantic -Wall -Wfloat-equal -Wundef -Wcast-align -Wwrite-strings -Wmissing-declarations -Wredundant-decls -Wshadow -Woverloaded-virtual -fopenmp=libomp -mpopcnt -O3 -DNDEBUG -std=gnu++17 -fPIC -fvisibility=hidden   -fopenmp=libomp -DAER_THRUST_GPU -DAER_THRUST_ROCM -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src -isystem/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/third-party/headers -ffast-math -fPIC -O3 -ferror-limit=3 -Wno-unused-lambda-capture -Wno-bitwise-instead-of-logical -Wno-inconsistent-missing-override -Wno-cast-align -Wno-float-equal -Wno-unused-variable -Wno-unused-but-set-variable -Wno-switch -Wno-writable-strings -Wno-shadow -Wno-delete-non-abstract-non-virtual-dtor -Wno-pessimizing-move -Wno-return-type-c-linkage -Wno-overloaded-virtual -Wno-braced-scalar-init -mfma -mavx2 -x hip --offload-arch=gfx1201 -MD -MT qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/__/__/__/src/simulators/statevector/qv_avx2.cpp.o -MF qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/__/__/__/src/simulators/statevector/qv_avx2.cpp.o.d -o qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/__/__/__/src/simulators/statevector/qv_avx2.cpp.o -c /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qv_avx2.cpp
+[2/3] /usr/lib64/rocm/llvm/bin/clang++ -DAER_THRUST_GPU -DAER_THRUST_ROCM -DAER_THRUST_SUPPORTED=TRUE -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -DUSE_PROF_API=1 -D__HIP_PLATFORM_AMD__=1 -Dcontroller_wrappers_EXPORTS -I/usr/include/python3.15 -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src -pedantic -Wall -Wfloat-equal -Wundef -Wcast-align -Wwrite-strings -Wmissing-declarations -Wredundant-decls -Wshadow -Woverloaded-virtual -fopenmp=libomp -mpopcnt -O3 -DNDEBUG -std=gnu++17 -fPIC -fvisibility=hidden   -fopenmp=libomp -DAER_THRUST_GPU -DAER_THRUST_ROCM -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -I/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src -isystem/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/third-party/headers -ffast-math -fPIC -O3 -ferror-limit=3 -Wno-unused-lambda-capture -Wno-bitwise-instead-of-logical -Wno-inconsistent-missing-override -Wno-cast-align -Wno-float-equal -Wno-unused-variable -Wno-unused-but-set-variable -Wno-switch -Wno-writable-strings -Wno-shadow -Wno-delete-non-abstract-non-virtual-dtor -Wno-pessimizing-move -Wno-return-type-c-linkage -Wno-overloaded-virtual -Wno-braced-scalar-init -mfma -mavx2 -x hip --offload-arch=gfx1201 -MD -MT qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/bindings.cc.o -MF qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/bindings.cc.o.d -o qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/bindings.cc.o -c /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:30:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/python_parser.hpp:20:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/pybind_json.hpp:262:45: warning: 'get_type' is deprecated: Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type() [-Wdeprecated-declarations]
+  262 |     auto type_str = std::string(py::str(obj.get_type()));
+      |                                             ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/pytypes.h:215:5: note: 'get_type' has been explicitly marked deprecated here
+  215 |     PYBIND11_DEPRECATED("Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type()")
+      |     ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/detail/common.h:183:43: note: expanded from macro 'PYBIND11_DEPRECATED'
+  183 | #    define PYBIND11_DEPRECATED(reason) [[deprecated(reason)]]
+      |                                           ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:30:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/python_parser.hpp:20:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/pybind_json.hpp:284:35: warning: 'get_type' is deprecated: Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type() [-Wdeprecated-declarations]
+  284 |           std::string(py::str(obj.get_type())));
+      |                                   ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/pytypes.h:215:5: note: 'get_type' has been explicitly marked deprecated here
+  215 |     PYBIND11_DEPRECATED("Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type()")
+      |     ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/detail/common.h:183:43: note: expanded from macro 'PYBIND11_DEPRECATED'
+  183 | #    define PYBIND11_DEPRECATED(reason) [[deprecated(reason)]]
+      |                                           ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:31:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/pybind_result.hpp:20:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/result.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/experiment_result.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/circuit.hpp:21:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/operations.hpp:736:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  736 |   std::unique(cpy.begin(), cpy.end());
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:54:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/simulators.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/extended_stabilizer_state.hpp:25:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/ch_runner.hpp:606:7: warning: use of infinity is undefined behavior due to the currently enabled floating-point options [-Wnan-infinity-disabled]
+  606 |   if (std::isinf(p_threshold) || std::isnan(p_threshold)) {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/ch_runner.hpp:606:34: warning: use of NaN is undefined behavior due to the currently enabled floating-point options [-Wnan-infinity-disabled]
+  606 |   if (std::isinf(p_threshold) || std::isnan(p_threshold)) {
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:279:24: warning: 'unary_function<long, long>' is deprecated [-Wdeprecated-declarations]
+  279 |       : public thrust::unary_function<difference_type, difference_type> {
+      |                        ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:52:25: note: in instantiation of member class 'AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor' requested here
+   52 |   using type = decltype(_THRUST_STD::declval<UnaryFunc>()(_THRUST_STD::declval<iterator_value_t<Iterator>>()));
+      |                         ^
+/usr/include/thrust/detail/config/libcxx.h:82:41: note: expanded from macro '_THRUST_STD'
+   82 | #  define _THRUST_STD                   ::std
+      |                                         ^
+/usr/include/thrust/detail/type_traits.h:172:25: note: in instantiation of template class 'thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>' requested here
+  172 |   using type = typename Then::type;
+      |                         ^
+/usr/include/thrust/iterator/detail/iterator_adaptor_base.h:58:7: note: in instantiation of template class 'thrust::detail::eval_if<true, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>, thrust::detail::identity_<thrust::use_default>>' requested here
+   58 |     : thrust::detail::
+      |       ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:86:31: note: in instantiation of template class 'thrust::detail::ia_dflt_help<thrust::use_default, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>>' requested here
+   86 |   using reference  = typename ia_dflt_help<Reference, transform_iterator_reference<UnaryFunc, Iterator>>::type;
+      |                               ^
+/usr/include/thrust/iterator/transform_iterator.h:201:14: note: in instantiation of template class 'thrust::detail::make_transform_iterator_base<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>, thrust::use_default, thrust::use_default>' requested here
+  201 |     : public detail::make_transform_iterator_base<AdaptableUnaryFunction, Iterator, Reference, Value>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_iterator_base_types.h:164:27: note: (skipping 28 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  164 |                              __void_t<typename _Iterator::iterator_category,
+      |                                                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:640:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>' requested here
+  640 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<long, long>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:331:22: warning: 'unary_function<thrust::complex<double>, thrust::complex<double>>' is deprecated [-Wdeprecated-declarations]
+  331 |     : public thrust::unary_function<thrust::complex<data_t>,
+      |                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:843:38: note: in instantiation of template class 'AER::QV::Chunk::complex_dot_scan<double>' requested here
+  843 |                                      complex_dot_scan<data_t>(),
+      |                                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:84:3: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<double>::sample_measure' requested here
+   84 |   DeviceChunkContainer() {
+      |   ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_construct.h:133:38: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<double>::DeviceChunkContainer' requested here
+  133 |       ::new(static_cast<void*>(__p)) _Tp(std::forward<_Args>(__args)...);
+      |                                      ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/alloc_traits.h:845:9: note: in instantiation of function template specialization 'std::_Construct<AER::QV::Chunk::DeviceChunkContainer<double>>' requested here
+  845 |         { std::_Construct(__p, std::forward<_Args>(__args)...); }
+      |                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:671:30: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<void>>::construct<AER::QV::Chunk::DeviceChunkContainer<double>>' requested here
+  671 |           allocator_traits<_Alloc>::construct(__a, _M_ptr(),
+      |                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: (skipping 14 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:640:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>' requested here
+  640 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<thrust::complex<double>, thrust::complex<double>>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:279:24: warning: 'unary_function<long, long>' is deprecated [-Wdeprecated-declarations]
+  279 |       : public thrust::unary_function<difference_type, difference_type> {
+      |                        ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:52:25: note: in instantiation of member class 'AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor' requested here
+   52 |   using type = decltype(_THRUST_STD::declval<UnaryFunc>()(_THRUST_STD::declval<iterator_value_t<Iterator>>()));
+      |                         ^
+/usr/include/thrust/detail/config/libcxx.h:82:41: note: expanded from macro '_THRUST_STD'
+   82 | #  define _THRUST_STD                   ::std
+      |                                         ^
+/usr/include/thrust/detail/type_traits.h:172:25: note: in instantiation of template class 'thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>' requested here
+  172 |   using type = typename Then::type;
+      |                         ^
+/usr/include/thrust/iterator/detail/iterator_adaptor_base.h:58:7: note: in instantiation of template class 'thrust::detail::eval_if<true, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>, thrust::detail::identity_<thrust::use_default>>' requested here
+   58 |     : thrust::detail::
+      |       ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:86:31: note: in instantiation of template class 'thrust::detail::ia_dflt_help<thrust::use_default, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>>' requested here
+   86 |   using reference  = typename ia_dflt_help<Reference, transform_iterator_reference<UnaryFunc, Iterator>>::type;
+      |                               ^
+/usr/include/thrust/iterator/transform_iterator.h:201:14: note: in instantiation of template class 'thrust::detail::make_transform_iterator_base<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>, thrust::use_default, thrust::use_default>' requested here
+  201 |     : public detail::make_transform_iterator_base<AdaptableUnaryFunction, Iterator, Reference, Value>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_iterator_base_types.h:164:27: note: (skipping 28 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  164 |                              __void_t<typename _Iterator::iterator_category,
+      |                                                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:644:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>' requested here
+  644 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<long, long>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:331:22: warning: 'unary_function<thrust::complex<float>, thrust::complex<float>>' is deprecated [-Wdeprecated-declarations]
+  331 |     : public thrust::unary_function<thrust::complex<data_t>,
+      |                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:843:38: note: in instantiation of template class 'AER::QV::Chunk::complex_dot_scan<float>' requested here
+  843 |                                      complex_dot_scan<data_t>(),
+      |                                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:84:3: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<float>::sample_measure' requested here
+   84 |   DeviceChunkContainer() {
+      |   ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_construct.h:133:38: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<float>::DeviceChunkContainer' requested here
+  133 |       ::new(static_cast<void*>(__p)) _Tp(std::forward<_Args>(__args)...);
+      |                                      ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/alloc_traits.h:845:9: note: in instantiation of function template specialization 'std::_Construct<AER::QV::Chunk::DeviceChunkContainer<float>>' requested here
+  845 |         { std::_Construct(__p, std::forward<_Args>(__args)...); }
+      |                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:671:30: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<void>>::construct<AER::QV::Chunk::DeviceChunkContainer<float>>' requested here
+  671 |           allocator_traits<_Alloc>::construct(__a, _M_ptr(),
+      |                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: (skipping 14 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:644:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>' requested here
+  644 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<thrust::complex<float>, thrust::complex<float>>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+9 warnings generated when compiling for gfx1201.
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:30:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/python_parser.hpp:20:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/pybind_json.hpp:262:45: warning: 'get_type' is deprecated: Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type() [-Wdeprecated-declarations]
+  262 |     auto type_str = std::string(py::str(obj.get_type()));
+      |                                             ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/pytypes.h:215:5: note: 'get_type' has been explicitly marked deprecated here
+  215 |     PYBIND11_DEPRECATED("Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type()")
+      |     ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/detail/common.h:183:43: note: expanded from macro 'PYBIND11_DEPRECATED'
+  183 | #    define PYBIND11_DEPRECATED(reason) [[deprecated(reason)]]
+      |                                           ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:30:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/python_parser.hpp:20:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/pybind_json.hpp:284:35: warning: 'get_type' is deprecated: Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type() [-Wdeprecated-declarations]
+  284 |           std::string(py::str(obj.get_type())));
+      |                                   ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/pytypes.h:215:5: note: 'get_type' has been explicitly marked deprecated here
+  215 |     PYBIND11_DEPRECATED("Call py::type::handle_of(h) or py::type::of(h) instead of h.get_type()")
+      |     ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/pybind11/include/pybind11/detail/common.h:183:43: note: expanded from macro 'PYBIND11_DEPRECATED'
+  183 | #    define PYBIND11_DEPRECATED(reason) [[deprecated(reason)]]
+      |                                           ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:31:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/pybind_result.hpp:20:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/result.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/results/experiment_result.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/circuit.hpp:21:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/framework/operations.hpp:736:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  736 |   std::unique(cpy.begin(), cpy.end());
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:54:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/simulators.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/extended_stabilizer_state.hpp:25:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/ch_runner.hpp:606:7: warning: use of infinity is undefined behavior due to the currently enabled floating-point options [-Wnan-infinity-disabled]
+  606 |   if (std::isinf(p_threshold) || std::isnan(p_threshold)) {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/extended_stabilizer/ch_runner.hpp:606:34: warning: use of NaN is undefined behavior due to the currently enabled floating-point options [-Wnan-infinity-disabled]
+  606 |   if (std::isinf(p_threshold) || std::isnan(p_threshold)) {
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:279:24: warning: 'unary_function<long, long>' is deprecated [-Wdeprecated-declarations]
+  279 |       : public thrust::unary_function<difference_type, difference_type> {
+      |                        ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:52:25: note: in instantiation of member class 'AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor' requested here
+   52 |   using type = decltype(_THRUST_STD::declval<UnaryFunc>()(_THRUST_STD::declval<iterator_value_t<Iterator>>()));
+      |                         ^
+/usr/include/thrust/detail/config/libcxx.h:82:41: note: expanded from macro '_THRUST_STD'
+   82 | #  define _THRUST_STD                   ::std
+      |                                         ^
+/usr/include/thrust/detail/type_traits.h:172:25: note: in instantiation of template class 'thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>' requested here
+  172 |   using type = typename Then::type;
+      |                         ^
+/usr/include/thrust/iterator/detail/iterator_adaptor_base.h:58:7: note: in instantiation of template class 'thrust::detail::eval_if<true, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>, thrust::detail::identity_<thrust::use_default>>' requested here
+   58 |     : thrust::detail::
+      |       ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:86:31: note: in instantiation of template class 'thrust::detail::ia_dflt_help<thrust::use_default, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>>>' requested here
+   86 |   using reference  = typename ia_dflt_help<Reference, transform_iterator_reference<UnaryFunc, Iterator>>::type;
+      |                               ^
+/usr/include/thrust/iterator/transform_iterator.h:201:14: note: in instantiation of template class 'thrust::detail::make_transform_iterator_base<AER::QV::Chunk::strided_range<thrust::complex<double> *>::stride_functor, thrust::counting_iterator<long>, thrust::use_default, thrust::use_default>' requested here
+  201 |     : public detail::make_transform_iterator_base<AdaptableUnaryFunction, Iterator, Reference, Value>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_iterator_base_types.h:164:27: note: (skipping 28 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  164 |                              __void_t<typename _Iterator::iterator_category,
+      |                                                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:640:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>' requested here
+  640 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<long, long>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:331:22: warning: 'unary_function<thrust::complex<double>, thrust::complex<double>>' is deprecated [-Wdeprecated-declarations]
+  331 |     : public thrust::unary_function<thrust::complex<data_t>,
+      |                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:843:38: note: in instantiation of template class 'AER::QV::Chunk::complex_dot_scan<double>' requested here
+  843 |                                      complex_dot_scan<data_t>(),
+      |                                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:84:3: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<double>::sample_measure' requested here
+   84 |   DeviceChunkContainer() {
+      |   ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_construct.h:133:38: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<double>::DeviceChunkContainer' requested here
+  133 |       ::new(static_cast<void*>(__p)) _Tp(std::forward<_Args>(__args)...);
+      |                                      ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/alloc_traits.h:845:9: note: in instantiation of function template specialization 'std::_Construct<AER::QV::Chunk::DeviceChunkContainer<double>>' requested here
+  845 |         { std::_Construct(__p, std::forward<_Args>(__args)...); }
+      |                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:671:30: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<void>>::construct<AER::QV::Chunk::DeviceChunkContainer<double>>' requested here
+  671 |           allocator_traits<_Alloc>::construct(__a, _M_ptr(),
+      |                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: (skipping 14 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:640:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<>>>>' requested here
+  640 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<thrust::complex<double>, thrust::complex<double>>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:279:24: warning: 'unary_function<long, long>' is deprecated [-Wdeprecated-declarations]
+  279 |       : public thrust::unary_function<difference_type, difference_type> {
+      |                        ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:52:25: note: in instantiation of member class 'AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor' requested here
+   52 |   using type = decltype(_THRUST_STD::declval<UnaryFunc>()(_THRUST_STD::declval<iterator_value_t<Iterator>>()));
+      |                         ^
+/usr/include/thrust/detail/config/libcxx.h:82:41: note: expanded from macro '_THRUST_STD'
+   82 | #  define _THRUST_STD                   ::std
+      |                                         ^
+/usr/include/thrust/detail/type_traits.h:172:25: note: in instantiation of template class 'thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>' requested here
+  172 |   using type = typename Then::type;
+      |                         ^
+/usr/include/thrust/iterator/detail/iterator_adaptor_base.h:58:7: note: in instantiation of template class 'thrust::detail::eval_if<true, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>, thrust::detail::identity_<thrust::use_default>>' requested here
+   58 |     : thrust::detail::
+      |       ^
+/usr/include/thrust/iterator/detail/transform_iterator.inl:86:31: note: in instantiation of template class 'thrust::detail::ia_dflt_help<thrust::use_default, thrust::detail::transform_iterator_reference<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>>>' requested here
+   86 |   using reference  = typename ia_dflt_help<Reference, transform_iterator_reference<UnaryFunc, Iterator>>::type;
+      |                               ^
+/usr/include/thrust/iterator/transform_iterator.h:201:14: note: in instantiation of template class 'thrust::detail::make_transform_iterator_base<AER::QV::Chunk::strided_range<thrust::complex<float> *>::stride_functor, thrust::counting_iterator<long>, thrust::use_default, thrust::use_default>' requested here
+  201 |     : public detail::make_transform_iterator_base<AdaptableUnaryFunction, Iterator, Reference, Value>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_iterator_base_types.h:164:27: note: (skipping 28 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  164 |                              __void_t<typename _Iterator::iterator_category,
+      |                                                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:644:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>' requested here
+  644 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<long, long>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/bindings.cc:15:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/qiskit_aer/backends/wrappers/aer_controller_binding.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:49:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/noise_model.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/noise/quantum_error.hpp:21:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_state.hpp:28:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/superoperator/superoperator_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/density_matrix/densitymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/unitary/unitarymatrix_thrust.hpp:19:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/qubitvector_thrust.hpp:34:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_manager.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:18:
+In file included from /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/chunk_container.hpp:69:
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/thrust_kernels.hpp:331:22: warning: 'unary_function<thrust::complex<float>, thrust::complex<float>>' is deprecated [-Wdeprecated-declarations]
+  331 |     : public thrust::unary_function<thrust::complex<data_t>,
+      |                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:843:38: note: in instantiation of template class 'AER::QV::Chunk::complex_dot_scan<float>' requested here
+  843 |                                      complex_dot_scan<data_t>(),
+      |                                      ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/simulators/statevector/chunk/device_chunk_container.hpp:84:3: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<float>::sample_measure' requested here
+   84 |   DeviceChunkContainer() {
+      |   ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/stl_construct.h:133:38: note: in instantiation of member function 'AER::QV::Chunk::DeviceChunkContainer<float>::DeviceChunkContainer' requested here
+  133 |       ::new(static_cast<void*>(__p)) _Tp(std::forward<_Args>(__args)...);
+      |                                      ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/alloc_traits.h:845:9: note: in instantiation of function template specialization 'std::_Construct<AER::QV::Chunk::DeviceChunkContainer<float>>' requested here
+  845 |         { std::_Construct(__p, std::forward<_Args>(__args)...); }
+      |                ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:671:30: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<void>>::construct<AER::QV::Chunk::DeviceChunkContainer<float>>' requested here
+  671 |           allocator_traits<_Alloc>::construct(__a, _M_ptr(),
+      |                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: (skipping 14 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+ 1038 |             _Sp_cp_type(__a._M_a, std::forward<_Args>(__args)...);
+      |             ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1038:6: note: in instantiation of function template specialization 'std::_Sp_counted_ptr_inplace<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>, __gnu_cxx::_S_atomic>::_Sp_counted_ptr_inplace<>' requested here
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr_base.h:1813:14: note: in instantiation of function template specialization 'std::__shared_count<>::__shared_count<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>, std::allocator<void>>' requested here
+ 1813 |         : _M_ptr(), _M_refcount(_M_ptr, __tag, std::forward<_Args>(__args)...)
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:463:4: note: in instantiation of function template specialization 'std::__shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::__shared_ptr<std::allocator<void>>' requested here
+  463 |         : __shared_ptr<_Tp>(__tag, std::forward<_Args>(__args)...)
+      |           ^
+/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/bits/shared_ptr.h:1065:14: note: in instantiation of function template specialization 'std::shared_ptr<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>::shared_ptr<std::allocator<void>>' requested here
+ 1065 |       return shared_ptr<_Tp>(_Sp_alloc_shared_tag<_Alloc>{__a},
+      |              ^
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/src/controllers/aer_controller.hpp:644:21: note: in instantiation of function template specialization 'std::make_shared<AER::Statevector::Executor<AER::Statevector::State<AER::QV::QubitVectorThrust<float>>>>' requested here
+  644 |         return std::make_shared<Statevector::Executor<
+      |                     ^
+/usr/include/thrust/functional.h:166:8: note: 'unary_function<thrust::complex<float>, thrust::complex<float>>' has been explicitly marked deprecated here
+  166 | struct THRUST_DEPRECATED unary_function
+      |        ^
+/usr/include/thrust/detail/config/deprecated.h:39:44: note: expanded from macro 'THRUST_DEPRECATED'
+   39 | #  define THRUST_DEPRECATED              [[deprecated]]
+      |                                            ^
+9 warnings generated when compiling for host.
+[3/3] : && /usr/lib64/rocm/llvm/bin/clang++ -fPIC -pedantic -Wall -Wfloat-equal -Wundef -Wcast-align -Wwrite-strings -Wmissing-declarations -Wredundant-decls -Wshadow -Woverloaded-virtual -fopenmp=libomp -mpopcnt -O3 -DNDEBUG  -shared    -fopenmp=libomp -Xlinker --dependency-file=qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/link.d  -o qiskit_aer/backends/wrappers/controller_wrappers.cpython-315-x86_64-linux-gnu.so qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/bindings.cc.o qiskit_aer/backends/wrappers/CMakeFiles/controller_wrappers.dir/__/__/__/src/simulators/statevector/qv_avx2.cpp.o  /usr/lib64/libopenblas.so  -ldl  /usr/lib64/libamdhip64.so.7.2.53211  --hip-link  --offload-arch=gfx1201  /usr/lib64/rocm/llvm/lib/clang/22/lib/linux/libclang_rt.builtins-x86_64.a  /usr/lib64/libspdlog.so.1.17.0  /usr/lib64/libfmt.so.12.1.0 && :
+
+-- Install configuration: "Release"
+-- Installing: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/qiskit-aer/build/temp.linux-x86_64-cpython-315/_skbuild/cmake-install/qiskit_aer/backends/controller_wrappers.cpython-315-x86_64-linux-gnu.so
+/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/build-env/lib/python3.15/site-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/qiskit_aer
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/aererror.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/aerprovider.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/version.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/aer_compiler.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/aer_simulator.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/aerbackend.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/backend_utils.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/backendconfiguration.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/backendproperties.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/compatibility.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/name_mapping.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/qasm_simulator.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/statevector_simulator.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/unitary_simulator.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/backends/controller_wrappers.cpython-315-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./qiskit_aer/backends
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/jobs
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/jobs
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs/aerjob.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/jobs
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/jobs/utils.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/jobs
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/library
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/default_qubits.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/library/control_flow_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/control_flow_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions/jump.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/control_flow_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions/mark.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/control_flow_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/control_flow_instructions/store.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/control_flow_instructions
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_amplitudes.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_clifford.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_data.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_density_matrix.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_expectation_value.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_matrix_product_state.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_probabilities.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_stabilizer.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_state.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_statevector.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_superop.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/save_instructions/save_unitary.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/save_instructions
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_density_matrix.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_matrix_product_state.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_stabilizer.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_statevector.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_superop.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/set_instructions/set_unitary.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library/set_instructions
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/library/instructions_table.csv -> build/bdist.linux-x86_64/wheel/./qiskit_aer/library
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/noise
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/noise_model.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/noiseerror.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/noise/device
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/device
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device/models.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/device
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/device/parameters.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/device
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/base_quantum_error.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/pauli_error.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/pauli_lindblad_error.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/quantum_error.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/readout_error.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/errors/standard_errors.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/errors
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/noise/passes
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/passes
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes/local_noise_pass.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/passes
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/noise/passes/relaxation_noise_pass.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/noise/passes
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/primitives
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/primitives
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives/estimator.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/primitives
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives/estimator_v2.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/primitives
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives/sampler.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/primitives
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/primitives/sampler_v2.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/primitives
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/quantum_info
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/quantum_info
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/quantum_info/states
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/quantum_info/states
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states/aer_densitymatrix.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/quantum_info/states
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states/aer_state.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/quantum_info/states
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/quantum_info/states/aer_statevector.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/quantum_info/states
+creating build/bdist.linux-x86_64/wheel/qiskit_aer/utils
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/utils
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/utils/noise_model_inserter.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/utils
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/utils/noise_transformation.py -> build/bdist.linux-x86_64/wheel/./qiskit_aer/utils
+copying build/lib.linux-x86_64-cpython-315/qiskit_aer/VERSION.txt -> build/bdist.linux-x86_64/wheel/./qiskit_aer
+running install_egg_info
+running egg_info
+creating qiskit_aer_gpu_rocm.egg-info
+writing qiskit_aer_gpu_rocm.egg-info/PKG-INFO
+writing dependency_links to qiskit_aer_gpu_rocm.egg-info/dependency_links.txt
+writing requirements to qiskit_aer_gpu_rocm.egg-info/requires.txt
+writing top-level names to qiskit_aer_gpu_rocm.egg-info/top_level.txt
+writing manifest file 'qiskit_aer_gpu_rocm.egg-info/SOURCES.txt'
+reading manifest file 'qiskit_aer_gpu_rocm.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*cpp' under directory 'qiskit_aer'
+warning: no previously-included files found matching 'src/third-party/*/lib/*.a'
+warning: no previously-included files found matching 'src/third-party/*/lib/*.lib'
+adding license file 'LICENSE.txt'
+writing manifest file 'qiskit_aer_gpu_rocm.egg-info/SOURCES.txt'
+Copying qiskit_aer_gpu_rocm.egg-info to build/bdist.linux-x86_64/wheel/./qiskit_aer_gpu_rocm-0.18.4-py3.15.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/qiskit_aer_gpu_rocm-0.18.4.dist-info/WHEEL
+creating '/home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/producto/wheelhouse/qiskit_aer_gpu_rocm-0.18.4-cp315-cp315-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'qiskit_aer/VERSION.txt'
+adding 'qiskit_aer/__init__.py'
+adding 'qiskit_aer/aererror.py'
+adding 'qiskit_aer/aerprovider.py'
+adding 'qiskit_aer/version.py'
+adding 'qiskit_aer/backends/__init__.py'
+adding 'qiskit_aer/backends/aer_compiler.py'
+adding 'qiskit_aer/backends/aer_simulator.py'
+adding 'qiskit_aer/backends/aerbackend.py'
+adding 'qiskit_aer/backends/backend_utils.py'
+adding 'qiskit_aer/backends/backendconfiguration.py'
+adding 'qiskit_aer/backends/backendproperties.py'
+adding 'qiskit_aer/backends/compatibility.py'
+adding 'qiskit_aer/backends/controller_wrappers.cpython-315-x86_64-linux-gnu.so'
+adding 'qiskit_aer/backends/name_mapping.py'
+adding 'qiskit_aer/backends/qasm_simulator.py'
+adding 'qiskit_aer/backends/statevector_simulator.py'
+adding 'qiskit_aer/backends/unitary_simulator.py'
+adding 'qiskit_aer/jobs/__init__.py'
+adding 'qiskit_aer/jobs/aerjob.py'
+adding 'qiskit_aer/jobs/utils.py'
+adding 'qiskit_aer/library/__init__.py'
+adding 'qiskit_aer/library/default_qubits.py'
+adding 'qiskit_aer/library/instructions_table.csv'
+adding 'qiskit_aer/library/control_flow_instructions/__init__.py'
+adding 'qiskit_aer/library/control_flow_instructions/jump.py'
+adding 'qiskit_aer/library/control_flow_instructions/mark.py'
+adding 'qiskit_aer/library/control_flow_instructions/store.py'
+adding 'qiskit_aer/library/save_instructions/__init__.py'
+adding 'qiskit_aer/library/save_instructions/save_amplitudes.py'
+adding 'qiskit_aer/library/save_instructions/save_clifford.py'
+adding 'qiskit_aer/library/save_instructions/save_data.py'
+adding 'qiskit_aer/library/save_instructions/save_density_matrix.py'
+adding 'qiskit_aer/library/save_instructions/save_expectation_value.py'
+adding 'qiskit_aer/library/save_instructions/save_matrix_product_state.py'
+adding 'qiskit_aer/library/save_instructions/save_probabilities.py'
+adding 'qiskit_aer/library/save_instructions/save_stabilizer.py'
+adding 'qiskit_aer/library/save_instructions/save_state.py'
+adding 'qiskit_aer/library/save_instructions/save_statevector.py'
+adding 'qiskit_aer/library/save_instructions/save_superop.py'
+adding 'qiskit_aer/library/save_instructions/save_unitary.py'
+adding 'qiskit_aer/library/set_instructions/__init__.py'
+adding 'qiskit_aer/library/set_instructions/set_density_matrix.py'
+adding 'qiskit_aer/library/set_instructions/set_matrix_product_state.py'
+adding 'qiskit_aer/library/set_instructions/set_stabilizer.py'
+adding 'qiskit_aer/library/set_instructions/set_statevector.py'
+adding 'qiskit_aer/library/set_instructions/set_superop.py'
+adding 'qiskit_aer/library/set_instructions/set_unitary.py'
+adding 'qiskit_aer/noise/__init__.py'
+adding 'qiskit_aer/noise/noise_model.py'
+adding 'qiskit_aer/noise/noiseerror.py'
+adding 'qiskit_aer/noise/device/__init__.py'
+adding 'qiskit_aer/noise/device/models.py'
+adding 'qiskit_aer/noise/device/parameters.py'
+adding 'qiskit_aer/noise/errors/__init__.py'
+adding 'qiskit_aer/noise/errors/base_quantum_error.py'
+adding 'qiskit_aer/noise/errors/pauli_error.py'
+adding 'qiskit_aer/noise/errors/pauli_lindblad_error.py'
+adding 'qiskit_aer/noise/errors/quantum_error.py'
+adding 'qiskit_aer/noise/errors/readout_error.py'
+adding 'qiskit_aer/noise/errors/standard_errors.py'
+adding 'qiskit_aer/noise/passes/__init__.py'
+adding 'qiskit_aer/noise/passes/local_noise_pass.py'
+adding 'qiskit_aer/noise/passes/relaxation_noise_pass.py'
+adding 'qiskit_aer/primitives/__init__.py'
+adding 'qiskit_aer/primitives/estimator.py'
+adding 'qiskit_aer/primitives/estimator_v2.py'
+adding 'qiskit_aer/primitives/sampler.py'
+adding 'qiskit_aer/primitives/sampler_v2.py'
+adding 'qiskit_aer/quantum_info/__init__.py'
+adding 'qiskit_aer/quantum_info/states/__init__.py'
+adding 'qiskit_aer/quantum_info/states/aer_densitymatrix.py'
+adding 'qiskit_aer/quantum_info/states/aer_state.py'
+adding 'qiskit_aer/quantum_info/states/aer_statevector.py'
+adding 'qiskit_aer/utils/__init__.py'
+adding 'qiskit_aer/utils/noise_model_inserter.py'
+adding 'qiskit_aer/utils/noise_transformation.py'
+adding 'qiskit_aer_gpu_rocm-0.18.4.dist-info/licenses/LICENSE.txt'
+adding 'qiskit_aer_gpu_rocm-0.18.4.dist-info/METADATA'
+adding 'qiskit_aer_gpu_rocm-0.18.4.dist-info/WHEEL'
+adding 'qiskit_aer_gpu_rocm-0.18.4.dist-info/top_level.txt'
+adding 'qiskit_aer_gpu_rocm-0.18.4.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+
+[6/7] Instalación local y comparación entre CPU y GPU
+Looking in links: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/producto/wheelhouse
+Processing ./wheelhouse/qiskit_aer_gpu_rocm-0.18.4-cp315-cp315-linux_x86_64.whl
+Requirement already satisfied: qiskit==2.6.2 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib64/python3.15/site-packages (2.6.2)
+Requirement already satisfied: numpy>=1.16.3 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib64/python3.15/site-packages (from qiskit-aer-gpu-rocm==0.18.4) (2.5.5)
+Requirement already satisfied: scipy>=1.0 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib64/python3.15/site-packages (from qiskit-aer-gpu-rocm==0.18.4) (1.18.1)
+Processing ./wheelhouse/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (from qiskit-aer-gpu-rocm==0.18.4)
+Processing ./wheelhouse/python_dateutil-4.0.0-py3-none-any.whl (from qiskit-aer-gpu-rocm==0.18.4)
+Requirement already satisfied: rustworkx>=0.15.0 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib64/python3.15/site-packages (from qiskit==2.6.2) (0.18.1)
+Requirement already satisfied: dill>=0.3 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib/python3.15/site-packages (from qiskit==2.6.2) (0.4.2.dev0)
+Requirement already satisfied: stevedore>=3.0.0 in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib/python3.15/site-packages (from qiskit==2.6.2) (5.10.0)
+Requirement already satisfied: typing-extensions in /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib/python3.15/site-packages (from qiskit==2.6.2) (4.16.0)
+Processing ./wheelhouse/tzdata-2026.6-py2.py3-none-any.whl (from python-dateutil>=2.8.0->qiskit-aer-gpu-rocm==0.18.4)
+Installing collected packages: tzdata, psutil, python-dateutil, qiskit-aer-gpu-rocm
+
+Successfully installed psutil-7.2.2 python-dateutil-4.0.0 qiskit-aer-gpu-rocm-0.18.4 tzdata-2026.6
+No broken requirements found.
+El módulo nativo instalado coincide con el del wheel.
+HIP 0 | AMD Radeon RX 9070 XT | gfx1201 | PCI 0000:03:00.0
+Kernel HIP correcto en gfx1201 (índice 0).
+Qiskit 2.6.2, Aer ROCm 0.18.4
+Módulo instalado: /home/luismibuendia/qiskit-aer-rocm/.trabajo-LIPOZKPO/prueba-env/lib64/python3.15/site-packages/qiskit_aer/__init__.py
+Dispositivos de Aer: ('CPU', 'GPU'). Índice HIP elegido: 0
+Grover ideal con solución 11
+  Aer confirmó device=GPU, method=statevector
+  P(11) = 1.000000000000
+Distribución de 12 qubits, 4096 probabilidades
+  Aer confirmó device=CPU, method=statevector
+  Aer confirmó device=GPU, method=statevector
+  Máxima diferencia absoluta GPU–CPU = 5.2e-18
+Matriz de densidad con canal de inversión de bit
+  Aer confirmó device=GPU, method=density_matrix
+  P(0) = 0.125000000000, P(1) = 0.875000000000
+VALIDACIÓN COMPLETA
+
+[7/7] Bibliotecas nativas, versiones e integridad
+INFO:auditwheel.wheel_abi:setting libc to glibc
+
+Producto validado: /home/luismibuendia/qiskit-aer-rocm/producto
+Wheel local: /home/luismibuendia/qiskit-aer-rocm/producto/wheelhouse/qiskit_aer_gpu_rocm-0.18.4-cp315-cp315-linux_x86_64.whl
