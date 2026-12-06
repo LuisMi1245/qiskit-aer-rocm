@@ -36,7 +36,7 @@ Si necesitas instalar las herramientas en Fedora convencional, puedes usar `sudo
 
 ```bash
 test ! -e "$HOME/qiskit-aer-rocm" &&
-unzip -n "$HOME/Descargas/Qiskit_Aer_ROCm_RX9070XT_Fedora45.zip" -d "$HOME" &&
+unzip -n "$HOME/Descargas/qiskit-aer-rocm-main.zip" -d "$HOME" &&
 toolbox create --release 45 --container aer-rocm-f45 &&
 toolbox enter aer-rocm-f45
 ```
