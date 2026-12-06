@@ -44,7 +44,7 @@ toolbox enter aer-rocm-f45
 ### Dentro de la Toolbx nueva
 
 ```bash
-cd "$HOME/qiskit-aer-rocm" &&
+cd "$HOME/qiskit-aer-rocm-main" &&
 bash compilar.sh
 ```
 
