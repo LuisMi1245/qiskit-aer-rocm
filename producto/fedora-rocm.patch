@@ -1,0 +1,106 @@
+--- a/cmake/dependency_utils.cmake
++++ b/cmake/dependency_utils.cmake
+@@ -26,7 +26,16 @@
+ 	_import_aer_system_dependency(nlohmann_json 3.11.3)
+ 	_import_aer_system_dependency(spdlog 1.14.1)
+ 
+-	if(AER_THRUST_BACKEND AND NOT AER_THRUST_BACKEND STREQUAL "CUDA")
++	if(AER_THRUST_BACKEND STREQUAL "ROCM")
++		# Fedora installs rocThrust as HIP headers and cmake(rocthrust).
++		find_path(AER_ROCTHRUST_INCLUDE_DIR NAMES thrust/device_vector.h
++			PATHS "${ROCM_PATH}/include" NO_DEFAULT_PATH REQUIRED)
++		# Clang already searches /usr/include after the C++ headers.
++		if(NOT AER_ROCTHRUST_INCLUDE_DIR STREQUAL "/usr/include")
++			include_directories(SYSTEM "${AER_ROCTHRUST_INCLUDE_DIR}")
++		endif()
++		message(STATUS "rocThrust headers: ${AER_ROCTHRUST_INCLUDE_DIR}")
++	elseif(AER_THRUST_BACKEND AND NOT AER_THRUST_BACKEND STREQUAL "CUDA")
+ 		string(TOLOWER ${AER_THRUST_BACKEND} THRUST_BACKEND)
+ 		_import_aer_system_dependency(Thrust 1.9.5)
+ 	endif()
+@@ -55,6 +64,10 @@
+ 	endif()
+ 	string(TOLOWER ${package} PACKAGE_LOWER) # Conan use lowercase for every lib
+ 	add_library(AER_DEPENDENCY_PKG::${PACKAGE_LOWER} INTERFACE IMPORTED)
+-	target_link_libraries(AER_DEPENDENCY_PKG::${PACKAGE_LOWER} PUBLIC INTERFACE ${package})
++	if(TARGET ${package}::${package})
++		target_link_libraries(AER_DEPENDENCY_PKG::${PACKAGE_LOWER} INTERFACE ${package}::${package})
++	else()
++		target_link_libraries(AER_DEPENDENCY_PKG::${PACKAGE_LOWER} INTERFACE ${package})
++	endif()
+ 	message(STATUS "Using system-provided ${PACKAGE_LOWER} library")
+ endmacro()
+--- a/cmake/FindPybind11.cmake
++++ b/cmake/FindPybind11.cmake
+@@ -91,7 +91,7 @@
+     set_target_properties(${target_name} PROPERTIES CXX_VISIBILITY_PRESET "hidden")
+     set_target_properties(${target_name} PROPERTIES CUDA_VISIBILITY_PRESET "hidden")
+     set_target_properties(${target_name} PROPERTIES
+-        CXX_STANDARD 14
++        CXX_STANDARD 17
+         LINKER_LANGUAGE CXX)
+     # Warning: Do not merge PROPERTIES when one of the variables can be empty, it breaks
+     # the rest of the properties so they are not properly added.
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -459,7 +459,12 @@
+     list(TRANSFORM ROCM_EXTRA_DEFS PREPEND -D)
+     add_definitions(${ROCM_EXTRA_DEFS})
+     list(APPEND ROCM_EXTRA_FLAGS ${ROCM_EXTRA_DEFS})
+-    list(APPEND ROCM_EXTRA_FLAGS -isystem${ROCM_PATH}/include; -I${AER_SIMULATOR_CPP_SRC_DIR} ; -isystem${AER_SIMULATOR_CPP_SRC_DIR}/third-party/headers; -ffast-math; -fPIC)
++    # Fedora uses /usr as ROCM_PATH. Moving /usr/include ahead of libstdc++
++    # breaks the #include_next <math.h> directive in <cmath>.
++    if(NOT "${ROCM_PATH}/include" STREQUAL "/usr/include")
++      list(APPEND ROCM_EXTRA_FLAGS "-isystem${ROCM_PATH}/include")
++    endif()
++    list(APPEND ROCM_EXTRA_FLAGS -I${AER_SIMULATOR_CPP_SRC_DIR} ; -isystem${AER_SIMULATOR_CPP_SRC_DIR}/third-party/headers; -ffast-math; -fPIC)
+ 
+     if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+       list(APPEND ROCM_EXTRA_FLAGS -O0)
+--- a/src/simulators/statevector/chunk/cuda_kernels.hpp
++++ b/src/simulators/statevector/chunk/cuda_kernels.hpp
+@@ -57,7 +57,7 @@
+ __global__ void dev_apply_function_sum(double *pReduceBuffer, kernel_t func,
+                                        uint_t buf_size, uint_t count) {
+   // One cache entry per warp/wavefront
+-  __shared__ double cache[_MAX_THD / _WS];
++  __shared__ double cache[_MAX_THD / 32];
+   double sum;
+   uint_t i, j, iChunk, nw;
+ 
+@@ -160,7 +160,7 @@
+ __global__ void dev_reduce_sum(double *pReduceBuffer, uint_t n,
+                                uint_t buf_size) {
+   // One cache entry per warp/wavefront
+-  __shared__ double cache[_MAX_THD / _WS];
++  __shared__ double cache[_MAX_THD / 32];
+   double sum;
+   uint_t i, j, iChunk, nw;
+ 
+@@ -208,7 +208,7 @@
+                                kernel_t func, uint_t buf_size, uint_t count,
+                                bool init) {
+   // One cache entry per warp/wavefront
+-  __shared__ thrust::complex<double> cache[_MAX_THD / _WS];
++  __shared__ thrust::complex<double> cache[_MAX_THD / 32];
+   thrust::complex<double> sum;
+   double tr, ti;
+   uint_t i, j, iChunk, nw;
+@@ -264,7 +264,7 @@
+ __global__ void dev_reduce_sum_complex(thrust::complex<double> *pReduceBuffer,
+                                        uint_t n, uint_t buf_size) {
+   // One cache entry per warp/wavefront
+-  __shared__ thrust::complex<double> cache[_MAX_THD / _WS];
++  __shared__ thrust::complex<double> cache[_MAX_THD / 32];
+   thrust::complex<double> sum;
+   double tr, ti;
+   uint_t i, j, iChunk, nw;
+@@ -314,7 +314,7 @@
+ __global__ void dev_reduce_sum_uint(uint_t *pReduceBuffer, uint_t n,
+                                     uint_t buf_size) {
+   // One cache entry per warp/wavefront
+-  __shared__ uint_t cache[_MAX_THD / _WS];
++  __shared__ uint_t cache[_MAX_THD / 32];
+   uint_t sum;
+   uint_t i, j, iChunk, nw;
+ 

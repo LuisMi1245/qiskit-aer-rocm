@@ -1,0 +1,31 @@
+
+qiskit_aer_gpu_rocm-0.18.4-cp315-cp315-linux_x86_64.whl is consistent
+with the following platform tag: "linux_x86_64".
+
+The wheel references external versioned symbols in these
+system-provided shared libraries: libamdhip64.so.7 with versions
+{'hip_4.2', 'hip_6.0'}, libstdc++.so.6 with versions
+{'GLIBCXX_3.4.20', 'GLIBCXX_3.4', 'GLIBCXX_3.4.32', 'CXXABI_1.3.3',
+'CXXABI_1.3.7', 'GLIBCXX_3.4.11', 'CXXABI_1.3.13', 'GLIBCXX_3.4.21',
+'GLIBCXX_3.4.17', 'GLIBCXX_3.4.22', 'GLIBCXX_3.4.15', 'CXXABI_1.3.11',
+'GLIBCXX_3.4.18', 'CXXABI_1.3.5', 'CXXABI_1.3.15', 'GLIBCXX_3.4.9',
+'CXXABI_1.3.1', 'GLIBCXX_3.4.30', 'CXXABI_1.3.9', 'GLIBCXX_3.4.14',
+'CXXABI_1.3', 'GLIBCXX_3.4.26', 'GLIBCXX_3.4.29', 'GLIBCXX_3.4.19',
+'CXXABI_1.3.2'}, libm.so.6 with versions {'GLIBC_2.29', 'GLIBC_2.2.5',
+'GLIBC_2.27', 'GLIBC_2.44', 'GLIBC_2.26', 'GLIBC_2.43', 'GLIBC_2.38'},
+libomp.so with versions {'VERSION'}, libgcc_s.so.1 with versions
+{'GCC_3.0', 'GCC_3.3', 'GCC_4.2.0', 'GCC_3.3.1', 'GCC_4.3.0'},
+libc.so.6 with versions {'GLIBC_2.16', 'GLIBC_2.14', 'GLIBC_2.4',
+'GLIBC_2.25', 'GLIBC_2.28', 'GLIBC_2.34', 'GLIBC_2.27', 'GLIBC_2.7',
+'GLIBC_ABI_DT_RELR', 'GLIBC_2.30', 'GLIBC_2.32', 'GLIBC_ABI_GNU2_TLS',
+'GLIBC_2.10', 'GLIBC_2.2.5', 'GLIBC_2.3.2', 'GLIBC_2.8', 'GLIBC_2.17',
+'GLIBC_2.6', 'GLIBC_2.26', 'GLIBC_2.15', 'GLIBC_2.3', 'GLIBC_2.3.4',
+'GLIBC_2.38', 'GLIBC_2.33'}, libhsa-runtime64.so.1 with versions
+{'ROCR_1'}, libelf.so.1 with versions {'ELFUTILS_1.0',
+'ELFUTILS_1.6'}, libnuma.so.1 with versions {'libnuma_1.1',
+'libnuma_1.2'}, libgfortran.so.5 with versions {'GFORTRAN_8'}
+
+This constrains the platform tag to "linux_x86_64". In order to
+achieve a more compatible tag, you would need to recompile a new wheel
+from source on a system with earlier versions of these libraries, such
+as a recent manylinux image.

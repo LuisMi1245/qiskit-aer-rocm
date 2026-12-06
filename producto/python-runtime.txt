@@ -1,0 +1,11 @@
+dill==0.4.2.dev0
+numpy==2.5.5
+psutil==7.2.2
+python-dateutil==4.0.0
+qiskit==2.6.2
+qiskit-aer-gpu-rocm==0.18.4
+rustworkx==0.18.1
+scipy==1.18.1
+stevedore==5.10.0
+typing_extensions==4.16.0
+tzdata==2026.6

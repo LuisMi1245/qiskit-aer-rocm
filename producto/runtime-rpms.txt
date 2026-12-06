@@ -1,0 +1,16 @@
+elfutils-libelf
+fmt
+glibc
+libdrm
+libgcc
+libgfortran
+libstdc++
+libzstd
+numactl-libs
+openblas-serial
+rocm-hip
+rocminfo
+rocm-omp-devel
+rocm-runtime
+spdlog
+zlib-ng-compat
