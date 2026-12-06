@@ -22,7 +22,7 @@ Toolbx comparte el kernel, los dispositivos y la carpeta personal con el anfitri
 
 ### En el anfitrión Fedora
 
-Guarda `Qiskit_Aer_ROCm_RX9070XT_Fedora45.zip` en `~/Descargas`. Si estás dentro de otra Toolbx, sal con `exit`. Comprueba que el nombre del contenedor y la carpeta de destino estén libres. El bloque de extracción comprueba primero que la carpeta de destino esté libre.
+Guarda este repositorio en tus `~/Descargas`. Si estás dentro de otra Toolbx, sal con `exit`. Comprueba que el nombre del contenedor y la carpeta de destino estén libres. El bloque de extracción comprueba primero que la carpeta de destino esté libre.
 
 ```bash
 toolbox --version
