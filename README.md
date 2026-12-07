@@ -172,3 +172,62 @@ El ejemplo usa el identificador PCI AMD `1002:7550` y requiere un runtime compat
 ## Referencias técnicas
 
 [Qiskit Aer 0.18.4](https://github.com/Qiskit/qiskit-aer/tree/0.18.4) · [Compilación con ROCm](https://github.com/Qiskit/qiskit-aer/blob/0.18.4/CONTRIBUTING.md) · [AerSimulator](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html) · [HIP y tamaño de onda](https://rocm.docs.amd.com/projects/HIP/en/docs-7.2.1/how-to/hip_cpp_language_extensions.html#warpsize) · [Toolbx](https://containertoolbx.org/) · [Podman](https://docs.podman.io/en/stable/markdown/podman-run.1.html) · [Etiquetas de compatibilidad de Python](https://packaging.python.org/en/latest/specifications/platform-compatibility-tags/)
+
+## 7. Instalar el wheel en Fedora con virtualenv fuera de Toolbx
+
+Cuando `compilar.sh` muestre **`Producto validado`**, escribe `exit` para salir de Toolbx. La carpeta `producto/` sigue disponible en tu directorio personal. Puedes usarla directamente para instalar Qiskit y Aer en un entorno independiente, sin volver a compilar.
+
+### Preparar Fedora 45
+
+Ejecuta los siguientes bloques en la misma terminal Bash del anfitrión. Ajusta `PRODUCTO` a la ruta que imprimió el script y elige una carpeta nueva para `ENTORNO`.
+
+```bash
+PRODUCTO="$HOME/qiskit-aer-rocm-main/producto"
+ENTORNO="$HOME/Virtualenvs/quantum"
+
+(cd "$PRODUCTO" && sha256sum -c SHA256SUMS)
+```
+
+Continúa solo si la verificación termina sin errores. **Este paso instala paquetes en Fedora.** Las bibliotecas de ROCm instaladas dentro de Toolbx quedan en el contenedor. Para ejecutar Aer fuera de él, instala las dependencias nativas que falten en el anfitrión. Revisa la lista que propone DNF antes de confirmar.
+
+```bash
+mapfile -t rpms < "$PRODUCTO/runtime-rpms.txt" &&
+sudo dnf install python3.15 python3-virtualenv "${rpms[@]}"
+```
+
+### Crear el entorno e instalar Qiskit y Aer
+
+El wheel requiere CPython 3.15. El siguiente bloque instala **Qiskit 2.6.2, Aer ROCm 0.18.4 y sus dependencias** desde `wheelhouse/` con las versiones registradas durante la compilación. Solo necesitas usar `sudo` para DNF.
+
+```bash
+if [[ -e "$ENTORNO" ]]; then
+    echo "Ya existe $ENTORNO. Elige otra ruta para el entorno nuevo."
+else
+    mkdir -p "$(dirname "$ENTORNO")" &&
+    /usr/bin/python3 -m virtualenv -p /usr/bin/python3.15 "$ENTORNO" &&
+    "$ENTORNO/bin/python" -m pip install --no-index \
+        --find-links="$PRODUCTO/wheelhouse" -r "$PRODUCTO/python-runtime.txt" &&
+    "$ENTORNO/bin/python" -m pip check
+fi
+```
+
+Evita instalar también `qiskit-aer` o `qiskit-aer-gpu` en este entorno. Ambas distribuciones comparten el módulo `qiskit_aer` con la versión ROCm.
+
+### Verificar la Radeon y activar el entorno
+
+Cuando `pip check` confirme que las dependencias están satisfechas, ejecuta las pruebas con el Python del nuevo entorno.
+
+```bash
+chmod u+x "$PRODUCTO/seleccionar_gpu" &&
+"$ENTORNO/bin/python" -I "$PRODUCTO/validar.py"
+```
+
+Comprueba que la sonda identifique la RX 9070 XT como `gfx1201`, que Aer indique `device=GPU` en las pruebas de la Radeon y que aparezca **`VALIDACIÓN COMPLETA`**.
+
+Para trabajar en una terminal nueva de Fedora, activa el entorno desde cualquier directorio. Si cambiaste la ruta de `ENTORNO`, usa esa misma ruta aquí.
+
+```bash
+source "$HOME/Virtualenvs/quantum/bin/activate"
+```
+
+Ejecuta tus programas con `python`. Al terminar, escribe `deactivate`.
